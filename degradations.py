@@ -222,6 +222,26 @@ def load_setup(path="eval_setup.txt"):
     return setup
 
 
+def load_splits(list_root="dataset"):
+    """video stem (lower case) -> "train" / "val" / "test", from all_videos.txt anywhere under list_root."""
+    import csv
+    hits = sorted(p for p in Path(list_root).rglob("all_videos.txt") if "__MACOSX" not in p.parts)
+    if not hits:
+        print(f"all_videos.txt not found under {list_root}: no train/val/test split known")
+        return {}
+    with open(hits[0], newline="", encoding="utf-8") as f:
+        rows = [{k.strip(): (v or "").strip() for k, v in r.items()} for r in csv.DictReader(f)]
+    return {Path(r["Video file"]).stem.lower(): r["Split"].lower() for r in rows}
+
+
+def videos_for_scenario(videos, scenario, degrade_split="test"):
+    """The original runs on every video (the classifier trains on it). A degraded scenario only needs the videos
+    the classifier is tested on, so it runs on the `degrade_split` videos only (None = all videos)."""
+    if not scenario["filters"] or not degrade_split:
+        return videos
+    return [v for v in videos if v.get("split") == degrade_split]
+
+
 def select_videos(cfg):
     """DATA_FOLDER/<sign>/<video>: the folder name is the sign. Same rule as the MediaPipe notebook used:
     signs in alphabetical order, the first `videos_per_sign` videos of each, at most `max_signs` signs.
@@ -236,6 +256,7 @@ def select_videos(cfg):
         if missing:
             raise FileNotFoundError(f"Signs not found in {root}: {missing}")
         folders = [root / s for s in sorted(wanted)]
+    splits = load_splits(cfg.get("list_root", "dataset"))
     videos, n_signs = [], 0
     for sign in folders:
         files = [f for f in sorted(sign.iterdir())
@@ -244,7 +265,8 @@ def select_videos(cfg):
             files = files[:cfg["videos_per_sign"]]
         if not files:
             continue                                    # skip folders with no videos
-        videos += [{"sign": sign.name, "video": f"{sign.name}__{f.stem}", "path": str(f)} for f in files]
+        videos += [{"sign": sign.name, "video": f"{sign.name}__{f.stem}", "path": str(f),
+                    "split": splits.get(f.stem.lower(), "")} for f in files]
         n_signs += 1
         if cfg.get("max_signs") and not wanted and n_signs == cfg["max_signs"]:
             break
