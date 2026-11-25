@@ -1,0 +1,2 @@
+model,test,order,limit,original_accuracy,last_ok_level,first_bad_level,accuracy_there
+mediapipe,compression,codec,accuracy >= 90% of original,0.759,38,43,0.611

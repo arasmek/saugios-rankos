@@ -1,0 +1,8 @@
+scenario,kp_dir,videos,unusable,shoulders_found,hand_found
+original,keypoints/kp_mediapipe,91,0,1.0,0.444
+compression_23,keypoints/kp_mediapipe_compression_23,36,0,1.0,0.473
+compression_28,keypoints/kp_mediapipe_compression_28,36,0,1.0,0.468
+compression_33,keypoints/kp_mediapipe_compression_33,36,0,1.0,0.475
+compression_38,keypoints/kp_mediapipe_compression_38,36,0,1.0,0.469
+compression_43,keypoints/kp_mediapipe_compression_43,36,0,0.997,0.396
+compression_51,keypoints/kp_mediapipe_compression_51,36,1,0.962,0.23
