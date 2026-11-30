@@ -5,45 +5,51 @@
   "mirror": false,
   "min_conf": 0.0,
   "epochs": 200,
-  "n_classes": 3,
+  "n_classes": 44,
   "n_joints": 52,
-  "n_train": 45,
-  "n_val": 10,
-  "n_test": 36,
+  "n_train": 646,
+  "n_val": 167,
+  "n_test": 535,
   "runs": [
     {
       "seed": 0,
-      "val_top1": 1.0,
-      "test_top1": 0.8055555555555556,
-      "test_top5": 1.0
+      "val_top1": 0.8502994011976048,
+      "test_top1": 0.7327102803738318,
+      "test_top5": 0.8785046728971962
     },
     {
       "seed": 1,
-      "val_top1": 1.0,
-      "test_top1": 0.75,
-      "test_top5": 1.0
+      "val_top1": 0.8682634730538922,
+      "test_top1": 0.7495327102803738,
+      "test_top5": 0.8990654205607477
     },
     {
       "seed": 2,
-      "val_top1": 1.0,
-      "test_top1": 0.7222222222222222,
-      "test_top5": 1.0
+      "val_top1": 0.8502994011976048,
+      "test_top1": 0.7401869158878505,
+      "test_top5": 0.897196261682243
     }
   ],
-  "baseline_test_top1": 0.6944444444444444,
-  "baseline_test_top5": 1.0,
-  "test_top1_mean": 0.7592592592592592,
-  "test_top1_std": 0.03464497580346244,
-  "test_top5_mean": 1.0,
-  "test_top5_std": 0.0,
-  "val_top1_mean": 1.0,
-  "val_top1_std": 0.0,
-  "ensemble_test_top1": 0.7222222222222222,
-  "ensemble_test_top5": 1.0,
+  "baseline_test_top1": 0.3794392523364486,
+  "baseline_test_top5": 0.6616822429906543,
+  "test_top1_mean": 0.7408099688473521,
+  "test_top1_std": 0.00688184487052165,
+  "test_top5_mean": 0.891588785046729,
+  "test_top5_std": 0.009283280016044455,
+  "val_top1_mean": 0.8562874251497007,
+  "val_top1_std": 0.008468344684868795,
+  "ensemble_test_top1": 0.7607476635514019,
+  "ensemble_test_top5": 0.9121495327102803,
   "top_confusions_test": [
-    "BED1 -> BED2 (5)",
-    "AMAZING -> BED2 (2)",
-    "BED1 -> AMAZING (2)",
-    "AMAZING -> BED1 (1)"
+    "SUSPECT -> THINK (6)",
+    "GROW -> MONEY1 (5)",
+    "THROW2 -> HELLO (4)",
+    "THINK -> SUSPECT (3)",
+    "FIREMAN2 -> SUSPECT (2)",
+    "FIREMAN2 -> FIREMAN1 (2)",
+    "GOOD -> MONEY1 (2)",
+    "LOCK1 -> LOCK2 (2)",
+    "LOCK3 -> STATE (2)",
+    "MILK1 -> MONEY2 (2)"
   ]
 }
