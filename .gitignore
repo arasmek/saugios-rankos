@@ -234,4 +234,7 @@ cache/
 ._*
 
 # Trained classifier models (about 15 MB per run, retrain in minutes)
-results/*/model_seed*.pt
+results/**/model_seed*.pt
+
+# Downloaded pose-model files (MediaPipe .task)
+models/

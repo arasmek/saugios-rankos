@@ -407,7 +407,7 @@ def main():
     with open(osp.join(args.out_dir, "results.json"), "w") as f:
         json.dump(res, f, indent=2)
 
-    if args.test_dirs:
+    if True:  # always write degraded.csv (only "original" when there are no --test_dirs)
         print("testing the trained models on the other keypoint folders (test split):")
         evaluate_dirs(models, dev, args.test_dirs, stems[te], y[te], classes, args.coords, args.min_conf,
                       Xn[te], args.out_dir)
