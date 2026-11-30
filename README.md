@@ -20,6 +20,25 @@ One uniform process for every pose model:
 3. **Same classifier and split.** `sign_classifier.py`: a small transformer on keypoint positions, official signer-independent split from `all_videos.txt` (train 646 / val 167 / test 535 videos; test signers never seen in training), `MIN_CONF = 0` (like-for-like: SMPLest-X confidence is only 0/1), 3 seeds.
 4. **Train on clean, test on degraded.** For each pose model, the classifier is trained once on its clean keypoints and tested unchanged on the test videos of every degraded scenario. A test video with no usable keypoints (no shoulders found) counts as wrong. One classifier per model, so a model's numbers don't depend on which other models are compared.
 
+## How to run (every model the same way)
+
+Settings for everyone are in `eval_setup.txt` (all 1,348 videos at original resolution; degraded scenarios on the 535 test videos; tests `resolution`, `fps`, `compression`, `codec`). Don't change it for one model only. Videos are 640x480 (96%) or 960x540, so the resolution test starts at 360.
+
+**1. Keypoints, per pose model** (the clean ones first, then the degraded ones; finished videos are skipped, so every step can be stopped and restarted):
+
+| Model | Run | Writes |
+|---|---|---|
+| MediaPipe | `mediapipe_classifier.ipynb` (Run All), then `mediapipe_to_keypoints.ipynb` | `kp_mediapipe/` + `kp_mediapipe_<scenario>/` |
+| Sapiens | `sapiens_pipeline.ipynb` (runs `sapiens_to_keypoints.ipynb` at its end) | `kp_sapiens/` + `kp_sapiens_<scenario>/` |
+| SMPLest-X | on the GPU machine, from the SMPLest-X repo: `PYTHONPATH=$(pwd):/path/to/saugios-rankos python /path/to/saugios-rankos/smplestx_extract.py --repo /path/to/saugios-rankos --gpu 0` | `kp_smplestx_<scenario>/` (`kp_smplestx/` is already in git) |
+
+Before a full MediaPipe run, delete the old `keypoints/kp_mediapipe*` folders: they hold only 3 signs from an early test.
+Sapiens: `kp_sapiens/` in git was made with the first detected box; the pipeline now uses the largest box (like SMPLest-X), so rerun it for clean and degraded keypoints that match.
+
+**2. Classifier and comparison:** `model_comparison.ipynb`, Run All. Its first table shows the keypoint files per model and scenario: the `original` row must say **1348** for every model, each degraded row **535** (0 = that scenario is skipped for that model). It then trains one classifier per model on its clean keypoints (3 seeds, a few minutes on a GPU) and tests it on every degraded scenario. Results: `results/model_comparison/` (`classifier_summary.csv`, `classifier_thresholds.csv`, `classifier_accuracy.png`, one folder per model).
+
+**3. Commit:** the `keypoints/kp_<model>*` folders and `results/` (model checkpoints `*.pt` are ignored). Clear notebook outputs before committing.
+
 ## Files
 
 | File | What it does |

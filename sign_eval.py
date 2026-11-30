@@ -54,6 +54,25 @@ def train_and_test(model, scenarios, cfg, kp_root="keypoints", data_root="datase
     return out
 
 
+def status(models, scenarios, kp_root="keypoints"):
+    """Before training: how many keypoint files each model has per scenario (clean needs 1348, degraded 535)."""
+    rows = []
+    for m in models:
+        for s in scenarios:
+            d = keypoint_dir(kp_root, m, s)
+            n = sum(1 for _ in d.rglob("*.npz")) if d.is_dir() else 0
+            rows.append({"model": m, "scenario": s["scenario"], "folder": str(d), "files": n})
+    t = pd.DataFrame(rows)
+    table = t.pivot_table(index="scenario", columns="model", values="files", sort=False)
+    clean = t[t.scenario == scenarios[0]["scenario"]].set_index("model").files
+    for m, n in clean.items():
+        if n == 0:
+            print(f"{m}: no clean keypoints yet - it will be skipped")
+        elif n < 1348:
+            print(f"{m}: only {n} of 1348 clean videos have keypoints - results would not be comparable")
+    return table
+
+
 def collect(models, scenarios, out_root="results/model_comparison"):
     """One row per (model, scenario): accuracy = mean test top-1 over the classifier seeds (+ std, ensemble)."""
     meta = pd.DataFrame([{k: s[k] for k in ("scenario", "test", "level", "level_index", "order", "seed")}
@@ -72,6 +91,10 @@ def collect(models, scenarios, out_root="results/model_comparison"):
         ens = d[d.seed.astype(str) == "ensemble"].set_index("scenario")["top1"].rename("ensemble_accuracy")
         g = g.join(ens).reset_index()
         g.insert(0, "model", m)
+        res = Path(out_root) / m / "results.json"
+        if res.exists():
+            import json
+            g["n_classes"] = json.loads(res.read_text())["n_classes"]
         rows.append(g)
     if not rows:
         raise FileNotFoundError("No results yet")

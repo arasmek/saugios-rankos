@@ -1,5 +1,5 @@
 {
-  "resolution":     {"filters": [{"type": "resolution", "height": "LEVEL"}], "levels": [540, 360, 240, 180, 144, 96]},
+  "resolution":     {"filters": [{"type": "resolution", "height": "LEVEL"}], "levels": [360, 240, 180, 144, 96]},
   "fps":            {"filters": [{"type": "fps", "fps": "LEVEL"}], "levels": [25, 20, 15, 10, 5]},
   "compression":    {"filters": [{"type": "codec", "codec": "libx264", "crf": "LEVEL"}], "levels": [23, 28, 33, 38, 43, 51]},
   "codec":          {"filters": [{"type": "codec", "codec": "LEVEL", "bitrate": "300k"}],
