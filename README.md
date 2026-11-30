@@ -32,12 +32,12 @@ Settings for everyone are in `eval_setup.txt` (all 1,348 videos at original reso
 | Sapiens | `sapiens_pipeline.ipynb` (runs `sapiens_to_keypoints.ipynb` at its end) | `kp_sapiens/` + `kp_sapiens_<scenario>/` |
 | SMPLest-X | on the GPU machine, from the SMPLest-X repo: `PYTHONPATH=$(pwd):/path/to/saugios-rankos python /path/to/saugios-rankos/smplestx_extract.py --repo /path/to/saugios-rankos --gpu 0` | `kp_smplestx_<scenario>/` (`kp_smplestx/` is already in git) |
 
-Before a full MediaPipe run, delete the old `keypoints/kp_mediapipe*` folders: they hold only 3 signs from an early test.
+Before a full MediaPipe run, delete the old `keypoints/kp_mediapipe*` folders and `results/model_comparison/mediapipe/`: they hold only 3 signs from an early test, and that classifier would otherwise be reused.
 Sapiens: `kp_sapiens/` in git was made with the first detected box; the pipeline now uses the largest box (like SMPLest-X), so rerun it for clean and degraded keypoints that match.
 
-**2. Classifier and comparison:** `model_comparison.ipynb`, Run All. Its first table shows the keypoint files per model and scenario: the `original` row must say **1348** for every model, each degraded row **535** (0 = that scenario is skipped for that model). It then trains one classifier per model on its clean keypoints (3 seeds, a few minutes on a GPU) and tests it on every degraded scenario. Results: `results/model_comparison/` (`classifier_summary.csv`, `classifier_thresholds.csv`, `classifier_accuracy.png`, one folder per model).
+**2. Classifier and comparison:** `model_comparison.ipynb`, Run All. Its first table shows the keypoint files per model and scenario: the `original` row must say **1348** for every model, each degraded row **535** (0 = that scenario is skipped for that model). The first time, it trains one classifier per model on its clean keypoints (3 seeds, a few minutes on a GPU) and saves it; later runs load that frozen classifier and only test it, so new degraded tests can be added without changing earlier results (`RETRAIN = True` only when a model's clean keypoints change). Results: `results/model_comparison/` (`classifier_summary.csv`, `classifier_thresholds.csv`, `classifier_accuracy.png`, one folder per model).
 
-**3. Commit:** the `keypoints/kp_<model>*` folders and `results/` (model checkpoints `*.pt` are ignored). Clear notebook outputs before committing.
+**3. Commit:** the `keypoints/kp_<model>*` folders and `results/`, including the frozen classifiers `results/model_comparison/<model>/model_seed*.pt` (about 15 MB per model), so everyone tests the same classifier. Other `*.pt` files are ignored. Clear notebook outputs before committing.
 
 ## Files
 

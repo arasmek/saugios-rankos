@@ -32,8 +32,11 @@ def keypoint_dir(kp_root, model, scenario):
 
 
 def train_and_test(model, scenarios, cfg, kp_root="keypoints", data_root="dataset", out_root="results/model_comparison",
-                   python=sys.executable):
-    """Train the classifier on one model's clean keypoints and test it on every scenario that has keypoints."""
+                   python=sys.executable, retrain=False):
+    """Test one model's classifier on the clean test videos and every degraded scenario that has keypoints.
+    The classifier is trained on the clean keypoints only once: when no saved classifier exists yet in
+    out_root/<model>/ or with retrain=True. Otherwise the saved (frozen) classifier is loaded, so adding a new
+    test never changes the results of the scenarios already done."""
     clean = keypoint_dir(kp_root, model, scenarios[0])
     if not clean.is_dir():
         raise FileNotFoundError(f"No clean keypoints for {model}: {clean}. Run its pose notebook first.")
@@ -44,12 +47,15 @@ def train_and_test(model, scenarios, cfg, kp_root="keypoints", data_root="datase
     if skipped:
         print(f"[{model}] no keypoints yet, skipped: {skipped}")
     out = Path(out_root) / model
+    load = not retrain and any(out.glob("model_seed*.pt"))
     cmd = [python, "sign_classifier.py", "--data_root", str(data_root), "--kp_dir", str(clean),
            "--coords", cfg.get("coords", "2d"), "--seeds", str(cfg.get("seeds", 3)),
            "--epochs", str(cfg.get("epochs", 200)), "--min_conf", str(cfg.get("min_conf", 0.0)),
            "--label", cfg.get("label", "gloss"), "--out_dir", str(out),
-           *(["--mirror"] if cfg.get("mirror") else []), *(["--test_dirs", *tests] if tests else [])]
-    print(f"[{model}] training on {clean}, testing on original + {len(tests)} degraded scenarios")
+           *(["--mirror"] if cfg.get("mirror") else []), *(["--test_dirs", *tests] if tests else []),
+           *(["--load_models"] if load else [])]
+    print(f"[{model}] {'saved classifier from ' + str(out) if load else 'training on ' + str(clean)}, "
+          f"testing on original + {len(tests)} degraded scenarios")
     subprocess.run(cmd, check=True)
     return out
 

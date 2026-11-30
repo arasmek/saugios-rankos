@@ -329,6 +329,8 @@ def main():
     ap.add_argument("--seeds", type=int, default=3)
     ap.add_argument("--epochs", type=int, default=200)
     ap.add_argument("--out_dir", default="results/run")
+    ap.add_argument("--load_models", action="store_true",
+                    help="don't train: load model_seed*.pt from --out_dir and only test (on clean + --test_dirs)")
     ap.add_argument("--test_dirs", nargs="*", default=[],
                     help="NAME=DIR keypoint folders to test the trained models on (test split only)")
     args = ap.parse_args()
@@ -350,6 +352,26 @@ def main():
     # standardisation: it would break the rotation/mirror augmentation geometry.
     mu, g = np.zeros(X.shape[2], np.float32), 1.0
     Xn = X.astype(np.float32)
+
+    if args.load_models:                      # no training: test the classifiers saved in --out_dir
+        import glob
+        paths = sorted(glob.glob(osp.join(args.out_dir, "model_seed*.pt")),
+                       key=lambda p: int(osp.basename(p)[len("model_seed"):-3]))
+        if not paths:
+            raise SystemExit(f"--load_models: no model_seed*.pt in {args.out_dir} - train first")
+        models = []
+        for p in paths:
+            ck = torch.load(p, map_location=dev, weights_only=False)
+            if list(ck["classes"]) != classes or ck.get("coords", args.coords) != args.coords:
+                raise SystemExit(f"{p} was trained on other signs or coords than the keypoints now in {args.kp_dir}: "
+                                 "retrain (without --load_models)")
+            m = SignTransformer(X.shape[2], len(classes)).to(dev)
+            m.load_state_dict(ck["model"])
+            models.append(m.eval())
+        print(f"loaded {len(models)} saved classifiers from {args.out_dir} (no training)")
+        evaluate_dirs(models, dev, args.test_dirs, stems[te], y[te], classes, args.coords, args.min_conf,
+                      Xn[te], args.out_dir)
+        return
 
     res = {"kp_dir": args.kp_dir, "coords": args.coords, "label": args.label, "mirror": perm is not None,
            "min_conf": args.min_conf, "epochs": args.epochs,

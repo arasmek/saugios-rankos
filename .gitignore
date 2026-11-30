@@ -235,6 +235,8 @@ cache/
 
 # Trained classifier models (about 15 MB per run, retrain in minutes)
 results/**/model_seed*.pt
+# ...except the frozen classifiers of the main comparison: the degraded tests must use exactly these
+!results/model_comparison/*/model_seed*.pt
 
 # Downloaded pose-model files (MediaPipe .task)
 models/
