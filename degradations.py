@@ -21,12 +21,18 @@ VIDEO_TYPES = {".mp4", ".mov", ".avi", ".mkv", ".webm"}
 
 
 def ffmpeg():
-    """ffmpeg from PATH, otherwise the copy that comes with the imageio-ffmpeg package."""
-    exe = shutil.which("ffmpeg")
-    if exe:
+    """The ffmpeg bundled with the imageio-ffmpeg package first, so every machine encodes with the same ffmpeg
+    version and codec builds (system ffmpeg versions differ, and so would the compression artefacts).
+    Falls back to ffmpeg from PATH if imageio-ffmpeg is not installed."""
+    try:
+        import imageio_ffmpeg
+        return imageio_ffmpeg.get_ffmpeg_exe()
+    except ImportError:
+        exe = shutil.which("ffmpeg")
+        if not exe:
+            raise RuntimeError("No ffmpeg: pip install imageio-ffmpeg")
+        print("imageio-ffmpeg not installed, using system ffmpeg:", exe, "(pip install imageio-ffmpeg for identical results)")
         return exe
-    import imageio_ffmpeg
-    return imageio_ffmpeg.get_ffmpeg_exe()
 
 
 def read_video(path):
@@ -67,14 +73,22 @@ def save_video(frames, fps, path, codec="ffv1", options=()):
 
 
 def f_resolution(frames, fps, p, rng):
+    """Downscale to `height` (aspect ratio kept). A video already at or below that height is left as it is:
+    upscaling would not make it worse."""
     h, w = frames[0].shape[:2]
     new_h = int(p["height"]) // 2 * 2
+    if new_h >= h:
+        return frames, fps
     new_w = round(w * new_h / h / 2) * 2
     return [cv2.resize(f, (new_w, new_h), interpolation=cv2.INTER_AREA) for f in frames], fps
 
 
 def f_fps(frames, fps, p, rng):
+    """Keep every (fps / new_fps)-th frame. A video already at or below new_fps is left as it is: repeating
+    frames to raise the frame rate would not make it worse."""
     new_fps = float(p["fps"])
+    if new_fps >= fps:
+        return frames, fps
     n = max(1, round(len(frames) * new_fps / fps))
     return [frames[min(int(i * fps / new_fps), len(frames) - 1)] for i in range(n)], new_fps
 
@@ -92,9 +106,19 @@ def f_codec(frames, fps, p, rng):
     with tempfile.TemporaryDirectory() as tmp:
         file = Path(tmp) / f"video{ext}"
         encode(frames, fps, file, p["codec"], options)
-        raw = subprocess.run([ffmpeg(), "-loglevel", "error", "-i", str(file), "-fps_mode", "passthrough",
-                              "-f", "rawvideo", "-pix_fmt", "bgr24", "-"], capture_output=True, check=True).stdout
+        raw = decode(file)
     return list(np.frombuffer(raw, np.uint8).reshape(-1, h, w, 3)), fps
+
+
+def decode(file):
+    """Decode every stored frame (no frames dropped or duplicated). ffmpeg >= 5.1 calls the option -fps_mode,
+    older versions -vsync."""
+    for opt in ("-fps_mode", "-vsync"):
+        r = subprocess.run([ffmpeg(), "-loglevel", "error", "-i", str(file), opt, "passthrough",
+                            "-f", "rawvideo", "-pix_fmt", "bgr24", "-"], capture_output=True)
+        if r.returncode == 0:
+            return r.stdout
+    raise RuntimeError(f"ffmpeg could not decode {file}: {r.stderr.decode()[-300:]}")
 
 
 def f_blur(frames, fps, p, rng):
@@ -103,7 +127,10 @@ def f_blur(frames, fps, p, rng):
 
 
 def f_brightness(frames, fps, p, rng):
-    return [cv2.convertScaleAbs(f, alpha=1.0, beta=float(p["change"])) for f in frames], fps
+    """Add `change` to every pixel, clipped to 0-255 (cv2.convertScaleAbs would take the absolute value and turn
+    dark pixels bright again for negative changes)."""
+    c = float(p["change"])
+    return [np.clip(f.astype(np.float32) + c, 0, 255).astype(np.uint8) for f in frames], fps
 
 
 def f_noise(frames, fps, p, rng):
