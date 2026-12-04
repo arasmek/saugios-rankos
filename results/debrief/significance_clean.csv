@@ -1,0 +1,4 @@
+model A,model B,"A right, B wrong","B right, A wrong",acc A,acc B,p (exact McNemar)
+MediaPipe,Sapiens,67,52,0.746,0.718,0.19915839818564474
+MediaPipe,SMPLest-X,99,51,0.746,0.656,0.00010978172637063631
+Sapiens,SMPLest-X,86,53,0.718,0.656,0.0064348105395960874

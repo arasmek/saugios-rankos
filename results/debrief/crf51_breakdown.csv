@@ -1,0 +1,4 @@
+model,accuracy,no person found,accuracy where person found
+MediaPipe,0.26,7,0.263
+Sapiens,0.17,128,0.224
+SMPLest-X,0.213,130,0.281

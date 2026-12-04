@@ -1,0 +1,25 @@
+model,true,predicted,videos,shared
+MediaPipe,SUSPECT,THINK,8,"same location, one/two hands"
+MediaPipe,GROW,MONEY1,5,"same location, movement, one/two hands"
+MediaPipe,THROW2,HELLO,4,same one/two hands
+MediaPipe,FIREMAN2,THINK,3,"same location, movement, one/two hands"
+MediaPipe,MOTHER,WATER,3,"same location, movement, one/two hands"
+MediaPipe,THINK,SUSPECT,3,"same location, one/two hands"
+MediaPipe,BED1,BED2,2,variant of same sign
+MediaPipe,CELLPHONE,SLEEP,2,"same location, movement, one/two hands"
+Sapiens,GROW,MONEY1,4,"same location, movement, one/two hands"
+Sapiens,BED1,BED2,3,variant of same sign
+Sapiens,SUSPECT,THINK,3,"same location, one/two hands"
+Sapiens,THINK,SUSPECT,3,"same location, one/two hands"
+Sapiens,BED1,HELLO,2,"same location, movement, one/two hands"
+Sapiens,CELLPHONE,MONEY2,2,same one/two hands
+Sapiens,COMPLAIN,ME,2,"same location, movement, one/two hands"
+Sapiens,FIREMAN2,THINK,2,"same location, movement, one/two hands"
+SMPLest-X,FIREMAN2,FIREMAN1,6,variant of same sign
+SMPLest-X,AMAZING,BED1,5,"same location, movement, one/two hands"
+SMPLest-X,GROW,MONEY1,5,"same location, movement, one/two hands"
+SMPLest-X,THROW2,HELLO,5,same one/two hands
+SMPLest-X,BED1,AMAZING,4,"same location, movement, one/two hands"
+SMPLest-X,ME,COMPLAIN,4,"same location, movement, one/two hands"
+SMPLest-X,BED1,BED2,3,variant of same sign
+SMPLest-X,COMPLAIN,LIKE,3,"same location, movement, one/two hands"

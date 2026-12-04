@@ -1,0 +1,5 @@
+MajorLocation.2.0,mediapipe,sapiens,smplestx
+Body,0.905,0.846,0.912
+Hand,0.859,0.849,1.012
+Head,0.93,0.81,0.87
+Neutral,0.825,0.75,0.889

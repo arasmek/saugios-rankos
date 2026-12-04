@@ -1,0 +1,13 @@
+grouping,group,mediapipe,sapiens,smplestx,signs,videos
+Where the sign is made,Body,0.84,0.78,0.68,4,50
+Where the sign is made,Hand,0.762,0.715,0.646,11,130
+Where the sign is made,Head,0.728,0.74,0.689,19,235
+Where the sign is made,Neutral,0.734,0.661,0.578,9,109
+One or two hands,AsymmetricalDifferentHandshape,0.773,0.736,0.664,9,110
+One or two hands,OneHanded,0.716,0.695,0.646,30,370
+Path movement,Curved,0.694,0.624,0.6,7,85
+Path movement,NoPath,0.691,0.691,0.724,10,123
+Path movement,Straight,0.784,0.755,0.652,26,319
+Phonological complexity,1.0,0.759,0.748,0.667,23,282
+Phonological complexity,2.0,0.738,0.702,0.667,14,168
+Phonological complexity,3.0,0.718,0.647,0.6,7,85
