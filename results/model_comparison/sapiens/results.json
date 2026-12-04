@@ -1,0 +1,55 @@
+{
+  "kp_dir": "keypoints\\kp_sapiens",
+  "coords": "2d",
+  "label": "gloss",
+  "mirror": false,
+  "min_conf": 0.0,
+  "epochs": 200,
+  "n_classes": 44,
+  "n_joints": 52,
+  "n_train": 646,
+  "n_val": 167,
+  "n_test": 535,
+  "runs": [
+    {
+      "seed": 0,
+      "val_top1": 0.8502994011976048,
+      "test_top1": 0.6728971962616822,
+      "test_top5": 0.8485981308411215
+    },
+    {
+      "seed": 1,
+      "val_top1": 0.7844311377245509,
+      "test_top1": 0.6728971962616822,
+      "test_top5": 0.8467289719626169
+    },
+    {
+      "seed": 2,
+      "val_top1": 0.874251497005988,
+      "test_top1": 0.685981308411215,
+      "test_top5": 0.8373831775700935
+    }
+  ],
+  "baseline_test_top1": 0.17009345794392525,
+  "baseline_test_top5": 0.4616822429906542,
+  "test_top1_mean": 0.6772585669781931,
+  "test_top1_std": 0.006167909617826604,
+  "test_top5_mean": 0.8442367601246105,
+  "test_top5_std": 0.004905923909041601,
+  "val_top1_mean": 0.8363273453093812,
+  "val_top1_std": 0.037976641897086744,
+  "ensemble_test_top1": 0.7177570093457943,
+  "ensemble_test_top5": 0.8803738317757009,
+  "top_confusions_test": [
+    "GROW -> MONEY1 (4)",
+    "BED1 -> BED2 (3)",
+    "SUSPECT -> THINK (3)",
+    "THINK -> SUSPECT (3)",
+    "BED1 -> HELLO (2)",
+    "CELLPHONE -> MONEY2 (2)",
+    "COMPLAIN -> ME (2)",
+    "FIREMAN2 -> THINK (2)",
+    "FIREMAN2 -> FIREMAN1 (2)",
+    "FROM -> LOCK3 (2)"
+  ]
+}

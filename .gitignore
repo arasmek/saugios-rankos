@@ -220,7 +220,7 @@ __marimo__/
 .streamlit/secrets.toml
 
 # Sapiens: cloned repo, raw per-frame output, detector weights
-sapiens/
+/sapiens/
 sapiens_results/
 yolov8x.pt
 
