@@ -1,0 +1,5 @@
+group,mediapipe,sapiens,smplestx
+Complex handshapes (one-handed),0.615,0.544,0.714
+"Dynamic (handshape change, one-handed)",0.524,0.392,0.567
+Two-handed asymmetric,0.536,0.555,0.69
+Simple handshapes (comparison),0.622,0.539,0.565
