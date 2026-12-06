@@ -2674,6 +2674,541 @@ compression_38,7199652013477922-yes,YES,TAKE,True,False
 compression_38,7442618628569746-yes,YES,YES,True,True
 compression_38,9605571410103191-yes,YES,YES,True,True
 compression_38,9782863224987515-yes,YES,FEW,True,False
+compression_40,007936758801010857-amazing,AMAZING,AMAZING,True,True
+compression_40,028767628097788878-amazing,AMAZING,AMAZING,True,True
+compression_40,23954470722547194-amazing,AMAZING,FEW,True,False
+compression_40,4176254225382341-amazing,AMAZING,MOTHER,True,False
+compression_40,43375070344921074-amazing,AMAZING,AMAZING,True,True
+compression_40,6392035772297566-amazing,AMAZING,AMAZING,True,True
+compression_40,7384953838614148-amazing,AMAZING,AMAZING,True,True
+compression_40,851486103891147-amazing,AMAZING,FEW,True,False
+compression_40,9181228758488049-amazing,AMAZING,AMAZING,True,True
+compression_40,9361496168890913-amazing,AMAZING,AMAZING,True,True
+compression_40,961710867146208-amazing,AMAZING,AMAZING,True,True
+compression_40,010505572845943778-bed,BED1,BED1,True,True
+compression_40,2408420538926983-bed,BED1,BED1,True,True
+compression_40,364470520343124-bed,BED1,BED2,True,False
+compression_40,38078046724800196-bed,BED1,BED2,True,False
+compression_40,39343633777497744-bed,BED1,BED2,True,False
+compression_40,5210609441885852-bed,BED1,BED1,True,True
+compression_40,586395817126711-bed,BED1,BED1,True,True
+compression_40,6529066037089684-bed,BED1,HELLO,True,False
+compression_40,7041456864385043-bed,BED1,BED2,True,False
+compression_40,7504571212627438-bed,BED1,BED1,True,True
+compression_40,8157297751263874-bed,BED1,BED1,True,True
+compression_40,833013532810184-bed,BED1,BED1,True,True
+compression_40,9527007531687322-bed,BED1,AMAZING,True,False
+compression_40,2767301605274206-bed 2,BED2,BED2,True,True
+compression_40,27766510578240666-bed 2,BED2,BED2,True,True
+compression_40,39391120246843614-bed 2,BED2,BED2,True,True
+compression_40,5350432124376727-bed 2,BED2,BED2,True,True
+compression_40,5803380844903856-bed 2,BED2,BED2,True,True
+compression_40,5860298500998569-bed 2,BED2,BED2,True,True
+compression_40,7189489923194294-bed 2,BED2,BED2,True,True
+compression_40,7325110500516043-bed 2,BED2,BED2,True,True
+compression_40,7523828240380874-bed 2,BED2,BED2,True,True
+compression_40,830537237619974-bed 2,BED2,BED2,True,True
+compression_40,860063381086841-bed 2,BED2,BED2,True,True
+compression_40,9351465869786617-bed 2,BED2,BED1,True,False
+compression_40,3311081072929116-bored,BORED1,MILK1,True,False
+compression_40,4228766876363488-bored,BORED1,BORED1,True,True
+compression_40,5727887174123181-bored,BORED1,THINK,True,False
+compression_40,6873760036004362-bored,BORED1,BORED1,True,True
+compression_40,7269616422413365-bored,BORED1,THROW1,True,False
+compression_40,736388482033409-bored,BORED1,BORED1,True,True
+compression_40,7400333807571178-bored,BORED1,BORED1,True,True
+compression_40,780246156739028-bored,BORED1,TONGUE,True,False
+compression_40,7854135546075423-bored,BORED1,BORED1,True,True
+compression_40,8033433711387299-bored,BORED1,BORED1,True,True
+compression_40,814674206657146-bored,BORED1,BORED1,True,True
+compression_40,9319940949549748-bored,BORED1,BORED1,True,True
+compression_40,02237665483223239-bored 2,BORED2,BORED2,True,True
+compression_40,231775767417008-bored 2,BORED2,BORED2,True,True
+compression_40,38922228435710293-bored 2,BORED2,BORED2,True,True
+compression_40,4314489740445937-bored 2,BORED2,BORED2,True,True
+compression_40,4921345133226718-bored 2,BORED2,BORED2,True,True
+compression_40,5463571548087289-bored 2,BORED2,BORED2,True,True
+compression_40,5846810451440805-bored 2,BORED2,BORED2,True,True
+compression_40,6498346474587133-bored 2,BORED2,BORED2,True,True
+compression_40,7135165350901245-bored 2,BORED2,BORED2,True,True
+compression_40,9385056150640088-bored 2,BORED2,BORED2,True,True
+compression_40,9687876661540529-bored 2,BORED2,BORED2,True,True
+compression_40,05700961958389228-boss,BOSS,BOSS,True,True
+compression_40,12615641082168816-boss,BOSS,BOSS,True,True
+compression_40,27415951606415767-boss,BOSS,BOSS,True,True
+compression_40,3075859870885165-boss,BOSS,FEW,True,False
+compression_40,4202940494303924-boss,BOSS,BOSS,True,True
+compression_40,6227751400757471-boss,BOSS,FEW,True,False
+compression_40,6943977137024688-boss,BOSS,BOSS,True,True
+compression_40,7713345169788448-boss,BOSS,BOSS,True,True
+compression_40,8421186263442344-boss,BOSS,BOSS,True,True
+compression_40,8762740499189581-boss,BOSS,MILK1,True,False
+compression_40,8869132986492376-boss,BOSS,BOSS,True,True
+compression_40,8878915940214986-boss,BOSS,BOSS,True,True
+compression_40,006127389015977647-cellphone,CELLPHONE,MONEY2,True,False
+compression_40,07116050113515926-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_40,1038454554769126-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_40,22431819253327867-cellphone,CELLPHONE,BED2,True,False
+compression_40,2822907509999888-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_40,6432542568758886-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_40,6822817271746731-cellphone,CELLPHONE,WATER,True,False
+compression_40,6867723264068031-cellphone,CELLPHONE,AMAZING,True,False
+compression_40,7894086948387891-cellphone,CELLPHONE,MONEY2,True,False
+compression_40,8800624959631007-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_40,8843605707149429-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_40,9108827774907267-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_40,046540984455033296-complain,COMPLAIN,COMPLAIN,True,True
+compression_40,07284946748821253-complain,COMPLAIN,ME,True,False
+compression_40,11815972900222538-complain,COMPLAIN,ME,True,False
+compression_40,27402223869138886-complain,COMPLAIN,COMPLAIN,True,True
+compression_40,28648977039986634-complain,COMPLAIN,ME,True,False
+compression_40,30740749175062376-complain,COMPLAIN,COMPLAIN,True,True
+compression_40,3735852275079681-complain,COMPLAIN,COMPLAIN,True,True
+compression_40,478155971211921-complain,COMPLAIN,COMPLAIN,True,True
+compression_40,5271706305567723-complain,COMPLAIN,COMPLAIN,True,True
+compression_40,6043440954224657-complain,COMPLAIN,COMPLAIN,True,True
+compression_40,6094287713997724-complain,COMPLAIN,COMPLAIN,True,True
+compression_40,7621589722406403-complain,COMPLAIN,COMPLAIN,True,True
+compression_40,83281939013372-complain,COMPLAIN,COMPLAIN,True,True
+compression_40,04246760132732286-effect,EFFECT,EFFECT,True,True
+compression_40,17112487789600683-effect,EFFECT,EFFECT,True,True
+compression_40,19587937806764666-effect,EFFECT,EFFECT,True,True
+compression_40,23618261645852834-effect,EFFECT,EFFECT,True,True
+compression_40,36051757587163547-effect,EFFECT,EFFECT,True,True
+compression_40,4782219591267236-effect,EFFECT,EFFECT,True,True
+compression_40,5302301241356766-effect,EFFECT,EFFECT,True,True
+compression_40,5602658560824378-effect,EFFECT,EFFECT,True,True
+compression_40,6792434617023917-effect,EFFECT,EFFECT,True,True
+compression_40,7746322924061295-effect,EFFECT,LOCK2,True,False
+compression_40,85041718521198-effect,EFFECT,IN,True,False
+compression_40,9000364498274309-effect,EFFECT,EFFECT,True,True
+compression_40,04811473584388826-few,FEW,MONEY1,True,False
+compression_40,3676004160452242-few,FEW,MONEY1,True,False
+compression_40,49089897134054294-few,FEW,HELLO,True,False
+compression_40,5240521827757312-few,FEW,HONEST,True,False
+compression_40,5843382799934238-few,FEW,FEW,True,True
+compression_40,6469023733592276-few,FEW,GROW,True,False
+compression_40,7365666114534664-few,FEW,FEW,True,True
+compression_40,7581636047431053-few,FEW,FEW,True,True
+compression_40,771838502318478-few,FEW,FEW,True,True
+compression_40,8678843065070294-few,FEW,FEW,True,True
+compression_40,8967787698887613-few,FEW,FEW,True,True
+compression_40,9202748967859651-few,FEW,FEW,True,True
+compression_40,9243821576552336-few,FEW,FEW,True,True
+compression_40,09041344178283772-fireman,FIREMAN1,FIREMAN1,True,True
+compression_40,1233533829512996-fireman,FIREMAN1,FIREMAN1,True,True
+compression_40,2294892331442393-fireman,FIREMAN1,FIREMAN1,True,True
+compression_40,2646697113787462-fireman,FIREMAN1,FIREMAN1,True,True
+compression_40,2845456376015394-fireman,FIREMAN1,FIREMAN1,True,True
+compression_40,31366579240400694-fireman,FIREMAN1,FIREMAN1,True,True
+compression_40,36642644361014165-fireman,FIREMAN1,FIREMAN1,True,True
+compression_40,3743536183616982-fireman,FIREMAN1,FIREMAN1,True,True
+compression_40,3766939939521712-fireman,FIREMAN1,FIREMAN2,True,False
+compression_40,5465231028341722-fireman,FIREMAN1,FIREMAN1,True,True
+compression_40,6255395385548708-fireman,FIREMAN1,FIREMAN1,True,True
+compression_40,6426319533763849-fireman,FIREMAN1,FIREMAN1,True,True
+compression_40,7699064060950205-fireman,FIREMAN1,FIREMAN1,True,True
+compression_40,07038379399661299-fireman 2,FIREMAN2,PUZZLED,True,False
+compression_40,17297550021811814-fireman 2,FIREMAN2,FIREMAN2,True,True
+compression_40,44509074722331055-fireman 2,FIREMAN2,PUZZLED,True,False
+compression_40,5016054921983975-fireman 2,FIREMAN2,FIREMAN2,True,True
+compression_40,5592210775195268-fireman 2,FIREMAN2,FIREMAN2,True,True
+compression_40,562399553383828-fireman 2,FIREMAN2,PUZZLED,True,False
+compression_40,5830929102831006-fireman 2,FIREMAN2,FIREMAN2,True,True
+compression_40,6438858360369129-fireman 2,FIREMAN2,FIREMAN2,True,True
+compression_40,8971710471947116-fireman 2,FIREMAN2,FIREMAN2,True,True
+compression_40,9231991494197995-fireman 2,FIREMAN2,FIREMAN2,True,True
+compression_40,9379007355792142-fireman 2,FIREMAN2,FIREMAN2,True,True
+compression_40,9424915356269774-fireman 2,FIREMAN2,FIREMAN1,True,False
+compression_40,9442420023455231-fireman 2,FIREMAN2,FIREMAN2,True,True
+compression_40,05213941696644975-from,FROM,FROM,True,True
+compression_40,22962898136957977-from,FROM,FROM,True,True
+compression_40,3981905732322184-from,FROM,LOCK3,True,False
+compression_40,5178112383566407-from,FROM,FROM,True,True
+compression_40,5968956337805873-from,FROM,FROM,True,True
+compression_40,6554499134521157-from,FROM,MILK2,True,False
+compression_40,7916495735966247-from,FROM,FROM,True,True
+compression_40,7982624362084811-from,FROM,LOCK1,True,False
+compression_40,8404819259670608-from,FROM,FROM,True,True
+compression_40,8590674171860304-from,FROM,FROM,True,True
+compression_40,9105172955066261-from,FROM,FROM,True,True
+compression_40,9282858815950668-from,FROM,FROM,True,True
+compression_40,16960262089159572-funny,FUNNY,GOOD,True,False
+compression_40,3236169782056022-funny,FUNNY,FUNNY,True,True
+compression_40,3388256543046215-funny,FUNNY,CELLPHONE,True,False
+compression_40,40898801268451423-funny,FUNNY,TONGUE,True,False
+compression_40,5008197933506486-funny,FUNNY,FUNNY,True,True
+compression_40,5062514169396015-funny,FUNNY,TONGUE,True,False
+compression_40,6076851156134202-funny,FUNNY,FUNNY,True,True
+compression_40,665679691255517-funny,FUNNY,FUNNY,True,True
+compression_40,6785003963191703-funny,FUNNY,FUNNY,True,True
+compression_40,698074572125073-funny,FUNNY,FUNNY,True,True
+compression_40,7974891092059726-funny,FUNNY,FUNNY,True,True
+compression_40,9098984638767753-funny,FUNNY,TAKE,True,False
+compression_40,008087702450223277-good,GOOD,GOOD,True,True
+compression_40,04311614622944249-good,GOOD,GOOD,True,True
+compression_40,1636907769941489-good,GOOD,GOOD,True,True
+compression_40,22413626372355933-good,GOOD,GOOD,True,True
+compression_40,5817237493367622-good,GOOD,GOOD,True,True
+compression_40,6449139793505076-good,GOOD,GOOD,True,True
+compression_40,6813680247909-good,GOOD,MONEY1,True,False
+compression_40,6983847344301657-good,GOOD,SLEEP,True,False
+compression_40,7699430066397663-good,GOOD,MONEY1,True,False
+compression_40,9338005039430839-good,GOOD,TAKE,True,False
+compression_40,9687874710872124-good,GOOD,MONEY1,True,False
+compression_40,971622461215417-good,GOOD,GOOD,True,True
+compression_40,10300467146849801-grow,GROW,GROW,True,True
+compression_40,19894911431161888-grow,GROW,GROW,True,True
+compression_40,23693065417975245-grow,GROW,MONEY1,True,False
+compression_40,2704691114024016-grow,GROW,GROW,True,True
+compression_40,36780783389399074-grow,GROW,MONEY1,True,False
+compression_40,42782040658509835-grow,GROW,GROW,True,True
+compression_40,43206846757943707-grow,GROW,GOOD,True,False
+compression_40,4478546155350185-grow,GROW,MONEY1,True,False
+compression_40,45599095529254696-grow,GROW,GROW,True,True
+compression_40,5941349283407933-grow,GROW,GROW,True,True
+compression_40,8693330848301724-grow,GROW,GROW,True,True
+compression_40,8938106061888118-grow,GROW,GROW,True,True
+compression_40,9221437579945158-grow,GROW,MONEY1,True,False
+compression_40,16501735528077632-hello,HELLO,HELLO,True,True
+compression_40,1789715889624135-hello,HELLO,AMAZING,True,False
+compression_40,3283413810240037-hello,HELLO,FIREMAN2,True,False
+compression_40,5018242902938022-hello,HELLO,HELLO,True,True
+compression_40,5339916560192981-hello,HELLO,HELLO,True,True
+compression_40,5911924789322505-hello,HELLO,FIREMAN2,True,False
+compression_40,7027473793210652-hello,HELLO,HELLO,True,True
+compression_40,7076961883712545-hello,HELLO,HELLO,True,True
+compression_40,7472491282176557-hello,HELLO,HELLO,True,True
+compression_40,7648996670040624-hello,HELLO,HELLO,True,True
+compression_40,8364377695946923-hello,HELLO,HELLO,True,True
+compression_40,9042145214602195-hello,HELLO,YES,True,False
+compression_40,9203138462369036-hello,HELLO,HELLO,True,True
+compression_40,9441415075906014-hello,HELLO,HELLO,True,True
+compression_40,021273201795612096-honest,HONEST,SLEEP,True,False
+compression_40,05966294226109237-honest,HONEST,HONEST,True,True
+compression_40,07124756949280875-honest,HONEST,HONEST,True,True
+compression_40,11775239102850565-honest,HONEST,MONEY1,True,False
+compression_40,24622145055242983-honest,HONEST,HONEST,True,True
+compression_40,3043237694179217-honest,HONEST,HONEST,True,True
+compression_40,31100317832351365-honest,HONEST,HONEST,True,True
+compression_40,336316703924449-honest,HONEST,GROW,True,False
+compression_40,6755699533521777-honest,HONEST,HONEST,True,True
+compression_40,744556653605045-honest,HONEST,HONEST,True,True
+compression_40,8123638080996338-honest,HONEST,HONEST,True,True
+compression_40,9427860399005261-honest,HONEST,HONEST,True,True
+compression_40,07918650930286386-in,IN,IN,True,True
+compression_40,24023101240023603-in,IN,EFFECT,True,False
+compression_40,2995032434827616-in,IN,IN,True,True
+compression_40,3257385521054097-in,IN,IN,True,True
+compression_40,4077326811340336-in,IN,FROM,True,False
+compression_40,4395266319587732-in,IN,IN,True,True
+compression_40,6487692101118172-in,IN,IN,True,True
+compression_40,775587550020437-in,IN,IN,True,True
+compression_40,8738676983634444-in,IN,IN,True,True
+compression_40,9562392038387719-in,IN,IN,True,True
+compression_40,9804579791560171-in,IN,IN,True,True
+compression_40,06793339114876251-like,LIKE,COMPLAIN,True,False
+compression_40,07790071532440357-like,LIKE,COMPLAIN,True,False
+compression_40,14992936899376108-like,LIKE,LIKE,True,True
+compression_40,5534005644089397-like,LIKE,LIKE,True,True
+compression_40,5814218831348728-like,LIKE,LIKE,True,True
+compression_40,618705132779968-like,LIKE,LIKE,True,True
+compression_40,7341162668077774-like,LIKE,LIKE,True,True
+compression_40,754822541664977-like,LIKE,LIKE,True,True
+compression_40,8311673208101575-like,LIKE,LIKE,True,True
+compression_40,8940965995167087-like,LIKE,ME,True,False
+compression_40,9359906689689883-like,LIKE,GROW,True,False
+compression_40,9890231765881607-like,LIKE,LIKE,True,True
+compression_40,01737573342017562-lock,LOCK1,FROM,True,False
+compression_40,2505723348580138-lock,LOCK1,LOCK1,True,True
+compression_40,3236578861048194-lock,LOCK1,LOCK1,True,True
+compression_40,32441911620852726-lock,LOCK1,LOCK1,True,True
+compression_40,4153714591008735-lock,LOCK1,LOCK1,True,True
+compression_40,6031397118143422-lock,LOCK1,LOCK1,True,True
+compression_40,6308074528622889-lock,LOCK1,WATER,True,False
+compression_40,7280683399053265-lock,LOCK1,LOCK1,True,True
+compression_40,7823986821268818-lock,LOCK1,LOCK1,True,True
+compression_40,8008652725129142-lock,LOCK1,LOCK1,True,True
+compression_40,8461654509651795-lock,LOCK1,EFFECT,True,False
+compression_40,9048307249380734-lock,LOCK1,LOCK1,True,True
+compression_40,9775762322894266-lock,LOCK1,EFFECT,True,False
+compression_40,9829235261455356-lock,LOCK1,READ,True,False
+compression_40,04221143689849938-lock 2,LOCK2,MONEY1,True,False
+compression_40,1037401808949161-lock 2,LOCK2,LOCK2,True,True
+compression_40,2036937846086384-lock 2,LOCK2,LOCK2,True,True
+compression_40,35587187968082534-lock 2,LOCK2,LOCK2,True,True
+compression_40,48125531932483545-lock 2,LOCK2,MONEY1,True,False
+compression_40,6385156834644499-lock 2,LOCK2,LOCK3,True,False
+compression_40,6628308182846039-lock 2,LOCK2,LOCK2,True,True
+compression_40,9955860901851175-lock 2,LOCK2,LOCK1,True,False
+compression_40,10381427482643102-lock 3,LOCK3,LOCK3,True,True
+compression_40,28384461946019557-lock 3,LOCK3,LOCK3,True,True
+compression_40,34070657821265127-lock 3,LOCK3,LOCK3,True,True
+compression_40,3965163310928186-lock 3,LOCK3,AMAZING,True,False
+compression_40,46990916993526644-lock 3,LOCK3,LOCK3,True,True
+compression_40,5268592516859316-lock 3,LOCK3,MILK1,True,False
+compression_40,5485132064587208-lock 3,LOCK3,LOCK3,True,True
+compression_40,6182035055663968-lock 3,LOCK3,LOCK3,True,True
+compression_40,7998942703054484-lock 3,LOCK3,AMAZING,True,False
+compression_40,8572101505941552-lock 3,LOCK3,STATE,True,False
+compression_40,8847763791008041-lock 3,LOCK3,LOCK3,True,True
+compression_40,94683783681536-lock 3,LOCK3,LOCK3,True,True
+compression_40,059398641585320267-me,ME,ME,True,True
+compression_40,08622704664772152-me,ME,ME,True,True
+compression_40,11091344459201657-me,ME,ME,True,True
+compression_40,1506254664622797-me,ME,FUNNY,True,False
+compression_40,16214681742267878-me,ME,YES,True,False
+compression_40,31080382328753453-me,ME,ME,True,True
+compression_40,4318620777117368-me,ME,MILK1,True,False
+compression_40,5289028229164205-me,ME,LIKE,True,False
+compression_40,5400816124395869-me,ME,ME,True,True
+compression_40,5834482146577376-me,ME,COMPLAIN,True,False
+compression_40,5968816675394137-me,ME,ME,True,True
+compression_40,8941049731507169-me,ME,COMPLAIN,True,False
+compression_40,9101168111350384-me,ME,ME,True,True
+compression_40,05508431578415407-milk,MILK1,BOSS,True,False
+compression_40,05896891084959677-milk,MILK1,BOSS,True,False
+compression_40,07605700088382661-milk,MILK1,SUSPECT,True,False
+compression_40,13840564937608724-milk,MILK1,MONEY2,True,False
+compression_40,4180054400928148-milk,MILK1,MONEY2,True,False
+compression_40,44681204092560045-milk,MILK1,MONEY2,True,False
+compression_40,6186153504167131-milk,MILK1,MONEY2,True,False
+compression_40,6843278718682517-milk,MILK1,THROW1,True,False
+compression_40,7973737888203138-milk,MILK1,MILK1,True,True
+compression_40,8347150757772597-milk,MILK1,MILK1,True,True
+compression_40,8836734405063897-milk,MILK1,LIKE,True,False
+compression_40,10151980491901491-milk 2,MILK2,MILK2,True,True
+compression_40,20888016796878928-milk 2,MILK2,MILK2,True,True
+compression_40,24305385036313631-milk 2,MILK2,MILK2,True,True
+compression_40,32037141981026096-milk 2,MILK2,MILK2,True,True
+compression_40,3277962532056877-milk 2,MILK2,LOCK3,True,False
+compression_40,400356235022832-milk 2,MILK2,MILK2,True,True
+compression_40,40693562690587415-milk 2,MILK2,MILK2,True,True
+compression_40,44428796347554167-milk 2,MILK2,MILK2,True,True
+compression_40,7285669729445197-milk 2,MILK2,MILK2,True,True
+compression_40,7718107633841029-milk 2,MILK2,MILK2,True,True
+compression_40,9247418128453402-milk 2,MILK2,MILK2,True,True
+compression_40,989198570889404-milk 2,MILK2,MILK2,True,True
+compression_40,03804573314016535-money,MONEY1,MONEY1,True,True
+compression_40,06874014137588702-money,MONEY1,MONEY1,True,True
+compression_40,1267097568238067-money,MONEY1,BORED2,True,False
+compression_40,2373609612308707-money,MONEY1,MONEY1,True,True
+compression_40,24474871303354728-money,MONEY1,MONEY1,True,True
+compression_40,30471262925487697-money,MONEY1,MONEY1,True,True
+compression_40,47706798454964705-money,MONEY1,MONEY1,True,True
+compression_40,48123866111508606-money,MONEY1,LIKE,True,False
+compression_40,5497746471053726-money,MONEY1,MONEY1,True,True
+compression_40,8010307506102743-money,MONEY1,MONEY1,True,True
+compression_40,8459571459137494-money,MONEY1,MONEY1,True,True
+compression_40,8824792397081636-money,MONEY1,MONEY1,True,True
+compression_40,018835854358505655-money 2,MONEY2,FEW,True,False
+compression_40,029712965052663964-money 2,MONEY2,MONEY2,True,True
+compression_40,20364848936726365-money 2,MONEY2,SLEEP,True,False
+compression_40,21267206323016485-money 2,MONEY2,BORED2,True,False
+compression_40,2555084103839649-money 2,MONEY2,MONEY2,True,True
+compression_40,442426642403589-money 2,MONEY2,MONEY2,True,True
+compression_40,5010256625497389-money 2,MONEY2,SLEEP,True,False
+compression_40,5017698883320447-money 2,MONEY2,BED2,True,False
+compression_40,8461864474082759-money 2,MONEY2,MONEY2,True,True
+compression_40,8762598780854707-money 2,MONEY2,CELLPHONE,True,False
+compression_40,9270006580695103-money 2,MONEY2,MONEY2,True,True
+compression_40,9694361872774049-money 2,MONEY2,SLEEP,True,False
+compression_40,9910338773456979-money 2,MONEY2,MONEY2,True,True
+compression_40,056051276819172546-mother,MOTHER,MONEY1,True,False
+compression_40,08810573270861677-mother,MOTHER,HELLO,True,False
+compression_40,14661507159729847-mother,MOTHER,MOTHER,True,True
+compression_40,2815788565679065-mother,MOTHER,TAKE,True,False
+compression_40,4194600384314444-mother,MOTHER,MOTHER,True,True
+compression_40,513364294341683-mother,MOTHER,WATER,True,False
+compression_40,5512725423274552-mother,MOTHER,MOTHER,True,True
+compression_40,6448721666124038-mother,MOTHER,WATER,True,False
+compression_40,733944694272519-mother,MOTHER,MOTHER,True,True
+compression_40,7756454968574309-mother,MOTHER,HELLO,True,False
+compression_40,834993915476457-mother,MOTHER,MOTHER,True,True
+compression_40,839986126568294-mother,MOTHER,MOTHER,True,True
+compression_40,9402319659205312-mother,MOTHER,WATER,True,False
+compression_40,961721877875569-mother,MOTHER,GOOD,True,False
+compression_40,9976001720896484-mother,MOTHER,MOTHER,True,True
+compression_40,010132905782320956-pretty,PRETTY,WATER,True,False
+compression_40,018118859440344526-pretty,PRETTY,SLEEP,True,False
+compression_40,026292968098281966-pretty,PRETTY,SLEEP,True,False
+compression_40,13525331022211162-pretty,PRETTY,CELLPHONE,True,False
+compression_40,14993020083386077-pretty,PRETTY,PRETTY,True,True
+compression_40,2156452083383824-pretty,PRETTY,SLEEP,True,False
+compression_40,5036626107958495-pretty,PRETTY,PRETTY,True,True
+compression_40,5225846544457893-pretty,PRETTY,TAKE,True,False
+compression_40,5646913105524691-pretty,PRETTY,SLEEP,True,False
+compression_40,7153451705206948-pretty,PRETTY,PRETTY,True,True
+compression_40,7596224532900506-pretty,PRETTY,PRETTY,True,True
+compression_40,9664433447701657-pretty,PRETTY,AMAZING,True,False
+compression_40,020168362734916512-proximalization,PROXIMALIZATION,PROXIMALIZATION,True,True
+compression_40,027446246836136057-proximalization,PROXIMALIZATION,HELLO,True,False
+compression_40,05754736898799684-proximalization,PROXIMALIZATION,TRANSFER,True,False
+compression_40,14883062294095195-proximalization,PROXIMALIZATION,PROXIMALIZATION,True,True
+compression_40,2728778520052795-proximalization,PROXIMALIZATION,PROXIMALIZATION,True,True
+compression_40,40686349710767433-proximalization,PROXIMALIZATION,PROXIMALIZATION,True,True
+compression_40,4882992036200968-proximalization,PROXIMALIZATION,TAKE,True,False
+compression_40,7541798500875414-proximalization,PROXIMALIZATION,EFFECT,True,False
+compression_40,7978966409741841-proximalization,PROXIMALIZATION,PROXIMALIZATION,True,True
+compression_40,8978587553547352-proximalization,PROXIMALIZATION,PROXIMALIZATION,True,True
+compression_40,9722921998418745-proximalization,PROXIMALIZATION,BED1,True,False
+compression_40,01622503354860405-puzzled,PUZZLED,SUSPECT,True,False
+compression_40,1047974272199772-puzzled,PUZZLED,PUZZLED,True,True
+compression_40,13405881824185117-puzzled,PUZZLED,PUZZLED,True,True
+compression_40,20750854556741483-puzzled,PUZZLED,PUZZLED,True,True
+compression_40,2706946530760075-puzzled,PUZZLED,PUZZLED,True,True
+compression_40,3293040329251744-puzzled,PUZZLED,PUZZLED,True,True
+compression_40,35449653931136615-puzzled,PUZZLED,PUZZLED,True,True
+compression_40,4119573667019625-puzzled,PUZZLED,YES,True,False
+compression_40,4250569199107541-puzzled,PUZZLED,PUZZLED,True,True
+compression_40,49036680227076035-puzzled,PUZZLED,FIREMAN1,True,False
+compression_40,8434813746072627-puzzled,PUZZLED,PUZZLED,True,True
+compression_40,929892595638057-puzzled,PUZZLED,FIREMAN2,True,False
+compression_40,06836612476374282-read,READ,EFFECT,True,False
+compression_40,10439418782525745-read,READ,MILK2,True,False
+compression_40,11695712459013086-read,READ,THROW2,True,False
+compression_40,3363898293845027-read,READ,READ,True,True
+compression_40,3372554058959365-read,READ,MILK2,True,False
+compression_40,44835657742775226-read,READ,READ,True,True
+compression_40,6024023486827315-read,READ,FEW,True,False
+compression_40,6264899046227357-read,READ,READ,True,True
+compression_40,7179257483743249-read,READ,READ,True,True
+compression_40,8679847374335452-read,READ,READ,True,True
+compression_40,8703954060284524-read,READ,IN,True,False
+compression_40,920002573608864-read,READ,MILK2,True,False
+compression_40,9985068116144047-read,READ,READ,True,True
+compression_40,00792407895198255-sleep,SLEEP,SLEEP,True,True
+compression_40,08177526594355822-sleep,SLEEP,SLEEP,True,True
+compression_40,2139029309275231-sleep,SLEEP,SLEEP,True,True
+compression_40,2281067908916985-sleep,SLEEP,SLEEP,True,True
+compression_40,4723150678110435-sleep,SLEEP,SLEEP,True,True
+compression_40,4923077555439661-sleep,SLEEP,SLEEP,True,True
+compression_40,6537841190153333-sleep,SLEEP,SLEEP,True,True
+compression_40,7096733878911947-sleep,SLEEP,SLEEP,True,True
+compression_40,8198688477414202-sleep,SLEEP,SLEEP,True,True
+compression_40,8841729385815713-sleep,SLEEP,SLEEP,True,True
+compression_40,8909948723540735-sleep,SLEEP,MONEY1,True,False
+compression_40,983844511939516-sleep,SLEEP,SLEEP,True,True
+compression_40,03511376661595733-state,STATE,STATE,True,True
+compression_40,1040803918886768-state,STATE,LOCK1,True,False
+compression_40,17524794178210668-state,STATE,STATE,True,True
+compression_40,18271197123208793-state,STATE,STATE,True,True
+compression_40,3788833575126329-state,STATE,STATE,True,True
+compression_40,4694461474234821-state,STATE,STATE,True,True
+compression_40,5794003489597817-state,STATE,BED2,True,False
+compression_40,697826811512068-state,STATE,STATE,True,True
+compression_40,7303575716454376-state,STATE,STATE,True,True
+compression_40,7564204869324316-state,STATE,STATE,True,True
+compression_40,874537940433896-state,STATE,STATE,True,True
+compression_40,04929006384894241-suspect,SUSPECT,SUSPECT,True,True
+compression_40,0802732750527857-suspect,SUSPECT,SUSPECT,True,True
+compression_40,1106625176205549-suspect,SUSPECT,SUSPECT,True,True
+compression_40,24352579944100605-suspect,SUSPECT,THINK,True,False
+compression_40,270548050578717-suspect,SUSPECT,BOSS,True,False
+compression_40,27639576523965825-suspect,SUSPECT,THINK,True,False
+compression_40,3088780257974417-suspect,SUSPECT,FUNNY,True,False
+compression_40,38371098487769073-suspect,SUSPECT,SUSPECT,True,True
+compression_40,3971637067514109-suspect,SUSPECT,THINK,True,False
+compression_40,4415722041019188-suspect,SUSPECT,FEW,True,False
+compression_40,5087907176577109-suspect,SUSPECT,BORED2,True,False
+compression_40,5388611099362861-suspect,SUSPECT,THINK,True,False
+compression_40,5952691413724642-suspect,SUSPECT,THINK,True,False
+compression_40,9206328656393465-suspect,SUSPECT,BOSS,True,False
+compression_40,35777208522732096-take,TAKE,TAKE,True,True
+compression_40,3863873468220538-take,TAKE,TAKE,True,True
+compression_40,4194556507610132-take,TAKE,TAKE,True,True
+compression_40,4733713256209504-take,TAKE,TONGUE,True,False
+compression_40,5432804607364146-take,TAKE,YES,True,False
+compression_40,5617280048659572-take,TAKE,TAKE,True,True
+compression_40,6131249808179218-take,TAKE,TAKE,True,True
+compression_40,6908254835180958-take,TAKE,TAKE,True,True
+compression_40,7990752827994236-take,TAKE,TAKE,True,True
+compression_40,9119549170580481-take,TAKE,TAKE,True,True
+compression_40,938121928998171-take,TAKE,ME,True,False
+compression_40,06170286063004182-think,THINK,BORED1,True,False
+compression_40,08518084784288305-think,THINK,THINK,True,True
+compression_40,4478704526203494-think,THINK,THINK,True,True
+compression_40,5556596744977407-think,THINK,THINK,True,True
+compression_40,5965960580596394-think,THINK,SUSPECT,True,False
+compression_40,7763349468767458-think,THINK,THINK,True,True
+compression_40,7815332110154865-think,THINK,THINK,True,True
+compression_40,8178850636707293-think,THINK,SUSPECT,True,False
+compression_40,8410803588889355-think,THINK,BORED2,True,False
+compression_40,8569232579936605-think,THINK,THINK,True,True
+compression_40,9182418417855749-think,THINK,THINK,True,True
+compression_40,9516214129149208-think,THINK,CELLPHONE,True,False
+compression_40,005696856133584172-throw,THROW1,SUSPECT,True,False
+compression_40,2106879577968408-throw,THROW1,YES,True,False
+compression_40,27452022146018185-throw,THROW1,SUSPECT,True,False
+compression_40,2961907544324851-throw,THROW1,THROW1,True,True
+compression_40,42349382103692634-throw,THROW1,THROW2,True,False
+compression_40,4747205014628586-throw,THROW1,MONEY1,True,False
+compression_40,5411137791196174-throw,THROW1,LIKE,True,False
+compression_40,5413192985560937-throw,THROW1,HELLO,True,False
+compression_40,5560196321217388-throw,THROW1,THROW1,True,True
+compression_40,576265465599193-throw,THROW1,BOSS,True,False
+compression_40,6948437877780458-throw,THROW1,MILK1,True,False
+compression_40,7464426614248485-throw,THROW1,FEW,True,False
+compression_40,9549461643109531-throw,THROW1,THROW1,True,True
+compression_40,24115745665442145-throw 2,THROW2,THROW2,True,True
+compression_40,25235156632490874-throw 2,THROW2,THROW2,True,True
+compression_40,39179514340711363-throw 2,THROW2,THROW2,True,True
+compression_40,43082027969479775-throw 2,THROW2,THROW2,True,True
+compression_40,5158933850074598-throw 2,THROW2,THROW2,True,True
+compression_40,5469295803118714-throw 2,THROW2,SLEEP,True,False
+compression_40,5864467346018862-throw 2,THROW2,THROW2,True,True
+compression_40,6969101015451555-throw 2,THROW2,THROW2,True,True
+compression_40,7285535544749062-throw 2,THROW2,FEW,True,False
+compression_40,7869215093173849-throw 2,THROW2,HELLO,True,False
+compression_40,8559216951209667-throw 2,THROW2,HELLO,True,False
+compression_40,8848193364363519-throw 2,THROW2,FEW,True,False
+compression_40,9084814148516305-throw 2,THROW2,BED1,True,False
+compression_40,10952554539506631-tongue,TONGUE,TONGUE,True,True
+compression_40,16538366877078858-tongue,TONGUE,TONGUE,True,True
+compression_40,18793572427530347-tongue,TONGUE,SUSPECT,True,False
+compression_40,3180818311436544-tongue,TONGUE,TONGUE,True,True
+compression_40,43750843655956917-tongue,TONGUE,TONGUE,True,True
+compression_40,44185907261489477-tongue,TONGUE,TONGUE,True,True
+compression_40,5322853783203081-tongue,TONGUE,PROXIMALIZATION,True,False
+compression_40,66732158236899-tongue,TONGUE,TONGUE,True,True
+compression_40,8437488963585511-tongue,TONGUE,TONGUE,True,True
+compression_40,9066607607927726-tongue,TONGUE,TONGUE,True,True
+compression_40,9388164161732007-tongue,TONGUE,TONGUE,True,True
+compression_40,14783178666202978-transfer,TRANSFER,PROXIMALIZATION,True,False
+compression_40,20980902919938638-transfer,TRANSFER,WATER,True,False
+compression_40,31680385666705835-transfer,TRANSFER,BED2,True,False
+compression_40,36673377111332806-transfer,TRANSFER,TRANSFER,True,True
+compression_40,45548435897858-transfer,TRANSFER,TRANSFER,True,True
+compression_40,4970823966591311-transfer,TRANSFER,TRANSFER,True,True
+compression_40,5506556109200023-transfer,TRANSFER,PROXIMALIZATION,True,False
+compression_40,5906631725173419-transfer,TRANSFER,TRANSFER,True,True
+compression_40,6306864386345432-transfer,TRANSFER,THROW2,True,False
+compression_40,707774891921211-transfer,TRANSFER,TRANSFER,True,True
+compression_40,8944236373969525-transfer,TRANSFER,TRANSFER,True,True
+compression_40,9496414283485668-transfer,TRANSFER,TRANSFER,True,True
+compression_40,9836563509263547-transfer,TRANSFER,MILK2,True,False
+compression_40,0032949557328998402-water,WATER,WATER,True,True
+compression_40,25669396550888335-water,WATER,WATER,True,True
+compression_40,28568822555970064-water,WATER,WATER,True,True
+compression_40,41194332281860335-water,WATER,WATER,True,True
+compression_40,4408911106822304-water,WATER,WATER,True,True
+compression_40,5521352697044284-water,WATER,WATER,True,True
+compression_40,6252432727581858-water,WATER,WATER,True,True
+compression_40,6604106363350253-water,WATER,WATER,True,True
+compression_40,7006268761752481-water,WATER,WATER,True,True
+compression_40,7705639151800205-water,WATER,WATER,True,True
+compression_40,8633906244621417-water,WATER,WATER,True,True
+compression_40,9541613491243199-water,WATER,WATER,True,True
+compression_40,029563612799205163-yes,YES,YES,True,True
+compression_40,05574938180658928-yes,YES,MILK1,True,False
+compression_40,09905526235759088-yes,YES,YES,True,True
+compression_40,41279108584600577-yes,YES,YES,True,True
+compression_40,5327840336837257-yes,YES,MILK1,True,False
+compression_40,541403296602635-yes,YES,YES,True,True
+compression_40,7199652013477922-yes,YES,TAKE,True,False
+compression_40,7442618628569746-yes,YES,YES,True,True
+compression_40,9605571410103191-yes,YES,YES,True,True
+compression_40,9782863224987515-yes,YES,FEW,True,False
 compression_43,007936758801010857-amazing,AMAZING,AMAZING,True,True
 compression_43,028767628097788878-amazing,AMAZING,AMAZING,True,True
 compression_43,23954470722547194-amazing,AMAZING,MONEY2,True,False
@@ -3209,6 +3744,1611 @@ compression_43,7199652013477922-yes,YES,TAKE,True,False
 compression_43,7442618628569746-yes,YES,YES,True,True
 compression_43,9605571410103191-yes,YES,YES,True,True
 compression_43,9782863224987515-yes,YES,LOCK1,True,False
+compression_45,007936758801010857-amazing,AMAZING,PRETTY,True,False
+compression_45,028767628097788878-amazing,AMAZING,AMAZING,True,True
+compression_45,23954470722547194-amazing,AMAZING,SLEEP,True,False
+compression_45,4176254225382341-amazing,AMAZING,SLEEP,True,False
+compression_45,43375070344921074-amazing,AMAZING,AMAZING,True,True
+compression_45,6392035772297566-amazing,AMAZING,AMAZING,True,True
+compression_45,7384953838614148-amazing,AMAZING,AMAZING,True,True
+compression_45,851486103891147-amazing,AMAZING,LIKE,True,False
+compression_45,9181228758488049-amazing,AMAZING,PRETTY,True,False
+compression_45,9361496168890913-amazing,AMAZING,AMAZING,True,True
+compression_45,961710867146208-amazing,AMAZING,FROM,True,False
+compression_45,010505572845943778-bed,BED1,BED2,True,False
+compression_45,2408420538926983-bed,BED1,BED1,True,True
+compression_45,364470520343124-bed,BED1,HELLO,True,False
+compression_45,38078046724800196-bed,BED1,CELLPHONE,True,False
+compression_45,39343633777497744-bed,BED1,BED1,True,True
+compression_45,5210609441885852-bed,BED1,BED1,True,True
+compression_45,586395817126711-bed,BED1,BED1,True,True
+compression_45,6529066037089684-bed,BED1,BED2,True,False
+compression_45,7041456864385043-bed,BED1,BED2,True,False
+compression_45,7504571212627438-bed,BED1,BED1,True,True
+compression_45,8157297751263874-bed,BED1,BED1,True,True
+compression_45,833013532810184-bed,BED1,BED1,True,True
+compression_45,9527007531687322-bed,BED1,AMAZING,True,False
+compression_45,2767301605274206-bed 2,BED2,BED2,True,True
+compression_45,27766510578240666-bed 2,BED2,BED2,True,True
+compression_45,39391120246843614-bed 2,BED2,BED2,True,True
+compression_45,5350432124376727-bed 2,BED2,BED2,True,True
+compression_45,5803380844903856-bed 2,BED2,BED2,True,True
+compression_45,5860298500998569-bed 2,BED2,BED2,True,True
+compression_45,7189489923194294-bed 2,BED2,BED2,True,True
+compression_45,7325110500516043-bed 2,BED2,BED2,True,True
+compression_45,7523828240380874-bed 2,BED2,BED2,True,True
+compression_45,830537237619974-bed 2,BED2,BED2,True,True
+compression_45,860063381086841-bed 2,BED2,BED2,True,True
+compression_45,9351465869786617-bed 2,BED2,BED2,True,True
+compression_45,3311081072929116-bored,BORED1,MILK1,True,False
+compression_45,4228766876363488-bored,BORED1,BORED1,True,True
+compression_45,5727887174123181-bored,BORED1,BORED1,True,True
+compression_45,6873760036004362-bored,BORED1,BORED1,True,True
+compression_45,7269616422413365-bored,BORED1,THROW1,True,False
+compression_45,736388482033409-bored,BORED1,BORED1,True,True
+compression_45,7400333807571178-bored,BORED1,BORED1,True,True
+compression_45,780246156739028-bored,BORED1,TONGUE,True,False
+compression_45,7854135546075423-bored,BORED1,BORED1,True,True
+compression_45,8033433711387299-bored,BORED1,SLEEP,True,False
+compression_45,814674206657146-bored,BORED1,BORED1,True,True
+compression_45,9319940949549748-bored,BORED1,BORED1,True,True
+compression_45,02237665483223239-bored 2,BORED2,AMAZING,True,False
+compression_45,231775767417008-bored 2,BORED2,BORED2,True,True
+compression_45,38922228435710293-bored 2,BORED2,BORED2,True,True
+compression_45,4314489740445937-bored 2,BORED2,BORED2,True,True
+compression_45,4921345133226718-bored 2,BORED2,BORED2,True,True
+compression_45,5463571548087289-bored 2,BORED2,BORED2,True,True
+compression_45,5846810451440805-bored 2,BORED2,BORED2,True,True
+compression_45,6498346474587133-bored 2,BORED2,BORED2,True,True
+compression_45,7135165350901245-bored 2,BORED2,BORED2,True,True
+compression_45,9385056150640088-bored 2,BORED2,BORED2,True,True
+compression_45,9687876661540529-bored 2,BORED2,BORED2,True,True
+compression_45,05700961958389228-boss,BOSS,BOSS,True,True
+compression_45,12615641082168816-boss,BOSS,YES,True,False
+compression_45,27415951606415767-boss,BOSS,BOSS,True,True
+compression_45,3075859870885165-boss,BOSS,MONEY1,True,False
+compression_45,4202940494303924-boss,BOSS,BOSS,True,True
+compression_45,6227751400757471-boss,BOSS,FEW,True,False
+compression_45,6943977137024688-boss,BOSS,BOSS,True,True
+compression_45,7713345169788448-boss,BOSS,BOSS,True,True
+compression_45,8421186263442344-boss,BOSS,BOSS,True,True
+compression_45,8762740499189581-boss,BOSS,MILK1,True,False
+compression_45,8869132986492376-boss,BOSS,BOSS,True,True
+compression_45,8878915940214986-boss,BOSS,HELLO,True,False
+compression_45,006127389015977647-cellphone,CELLPHONE,SLEEP,True,False
+compression_45,07116050113515926-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_45,1038454554769126-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_45,22431819253327867-cellphone,CELLPHONE,SLEEP,True,False
+compression_45,2822907509999888-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_45,6432542568758886-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_45,6822817271746731-cellphone,CELLPHONE,SLEEP,True,False
+compression_45,6867723264068031-cellphone,CELLPHONE,AMAZING,True,False
+compression_45,7894086948387891-cellphone,CELLPHONE,MONEY2,True,False
+compression_45,8800624959631007-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_45,8843605707149429-cellphone,CELLPHONE,SLEEP,True,False
+compression_45,9108827774907267-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_45,046540984455033296-complain,COMPLAIN,COMPLAIN,True,True
+compression_45,07284946748821253-complain,COMPLAIN,MONEY1,True,False
+compression_45,11815972900222538-complain,COMPLAIN,LIKE,True,False
+compression_45,27402223869138886-complain,COMPLAIN,COMPLAIN,True,True
+compression_45,28648977039986634-complain,COMPLAIN,COMPLAIN,True,True
+compression_45,30740749175062376-complain,COMPLAIN,ME,True,False
+compression_45,3735852275079681-complain,COMPLAIN,ME,True,False
+compression_45,478155971211921-complain,COMPLAIN,COMPLAIN,True,True
+compression_45,5271706305567723-complain,COMPLAIN,COMPLAIN,True,True
+compression_45,6043440954224657-complain,COMPLAIN,COMPLAIN,True,True
+compression_45,6094287713997724-complain,COMPLAIN,COMPLAIN,True,True
+compression_45,7621589722406403-complain,COMPLAIN,COMPLAIN,True,True
+compression_45,83281939013372-complain,COMPLAIN,COMPLAIN,True,True
+compression_45,04246760132732286-effect,EFFECT,EFFECT,True,True
+compression_45,17112487789600683-effect,EFFECT,EFFECT,True,True
+compression_45,19587937806764666-effect,EFFECT,EFFECT,True,True
+compression_45,23618261645852834-effect,EFFECT,EFFECT,True,True
+compression_45,36051757587163547-effect,EFFECT,EFFECT,True,True
+compression_45,4782219591267236-effect,EFFECT,EFFECT,True,True
+compression_45,5302301241356766-effect,EFFECT,STATE,True,False
+compression_45,5602658560824378-effect,EFFECT,EFFECT,True,True
+compression_45,6792434617023917-effect,EFFECT,IN,True,False
+compression_45,7746322924061295-effect,EFFECT,IN,True,False
+compression_45,85041718521198-effect,EFFECT,IN,True,False
+compression_45,9000364498274309-effect,EFFECT,PUZZLED,True,False
+compression_45,04811473584388826-few,FEW,FEW,True,True
+compression_45,3676004160452242-few,FEW,GROW,True,False
+compression_45,49089897134054294-few,FEW,EFFECT,True,False
+compression_45,5240521827757312-few,FEW,MONEY1,True,False
+compression_45,5843382799934238-few,FEW,FEW,True,True
+compression_45,6469023733592276-few,FEW,PROXIMALIZATION,True,False
+compression_45,7365666114534664-few,FEW,FEW,True,True
+compression_45,7581636047431053-few,FEW,FEW,True,True
+compression_45,771838502318478-few,FEW,FEW,True,True
+compression_45,8678843065070294-few,FEW,FEW,True,True
+compression_45,8967787698887613-few,FEW,CELLPHONE,True,False
+compression_45,9202748967859651-few,FEW,FEW,True,True
+compression_45,9243821576552336-few,FEW,FEW,True,True
+compression_45,09041344178283772-fireman,FIREMAN1,HELLO,True,False
+compression_45,1233533829512996-fireman,FIREMAN1,FIREMAN1,True,True
+compression_45,2294892331442393-fireman,FIREMAN1,HELLO,True,False
+compression_45,2646697113787462-fireman,FIREMAN1,FIREMAN1,True,True
+compression_45,2845456376015394-fireman,FIREMAN1,FIREMAN1,True,True
+compression_45,31366579240400694-fireman,FIREMAN1,FIREMAN1,True,True
+compression_45,36642644361014165-fireman,FIREMAN1,FIREMAN1,True,True
+compression_45,3743536183616982-fireman,FIREMAN1,FIREMAN1,True,True
+compression_45,3766939939521712-fireman,FIREMAN1,FIREMAN2,True,False
+compression_45,5465231028341722-fireman,FIREMAN1,FIREMAN1,True,True
+compression_45,6255395385548708-fireman,FIREMAN1,,False,False
+compression_45,6426319533763849-fireman,FIREMAN1,FIREMAN2,True,False
+compression_45,7699064060950205-fireman,FIREMAN1,FIREMAN1,True,True
+compression_45,07038379399661299-fireman 2,FIREMAN2,PUZZLED,True,False
+compression_45,17297550021811814-fireman 2,FIREMAN2,FROM,True,False
+compression_45,44509074722331055-fireman 2,FIREMAN2,FIREMAN2,True,True
+compression_45,5016054921983975-fireman 2,FIREMAN2,FIREMAN2,True,True
+compression_45,5592210775195268-fireman 2,FIREMAN2,FIREMAN2,True,True
+compression_45,562399553383828-fireman 2,FIREMAN2,SUSPECT,True,False
+compression_45,5830929102831006-fireman 2,FIREMAN2,FIREMAN2,True,True
+compression_45,6438858360369129-fireman 2,FIREMAN2,FIREMAN2,True,True
+compression_45,8971710471947116-fireman 2,FIREMAN2,FIREMAN2,True,True
+compression_45,9231991494197995-fireman 2,FIREMAN2,FIREMAN1,True,False
+compression_45,9379007355792142-fireman 2,FIREMAN2,FIREMAN2,True,True
+compression_45,9424915356269774-fireman 2,FIREMAN2,FIREMAN1,True,False
+compression_45,9442420023455231-fireman 2,FIREMAN2,FIREMAN1,True,False
+compression_45,05213941696644975-from,FROM,FROM,True,True
+compression_45,22962898136957977-from,FROM,FROM,True,True
+compression_45,3981905732322184-from,FROM,STATE,True,False
+compression_45,5178112383566407-from,FROM,MONEY1,True,False
+compression_45,5968956337805873-from,FROM,FROM,True,True
+compression_45,6554499134521157-from,FROM,GROW,True,False
+compression_45,7916495735966247-from,FROM,FROM,True,True
+compression_45,7982624362084811-from,FROM,MONEY1,True,False
+compression_45,8404819259670608-from,FROM,FROM,True,True
+compression_45,8590674171860304-from,FROM,FROM,True,True
+compression_45,9105172955066261-from,FROM,FROM,True,True
+compression_45,9282858815950668-from,FROM,FROM,True,True
+compression_45,16960262089159572-funny,FUNNY,HONEST,True,False
+compression_45,3236169782056022-funny,FUNNY,FUNNY,True,True
+compression_45,3388256543046215-funny,FUNNY,,False,False
+compression_45,40898801268451423-funny,FUNNY,TONGUE,True,False
+compression_45,5008197933506486-funny,FUNNY,FUNNY,True,True
+compression_45,5062514169396015-funny,FUNNY,TONGUE,True,False
+compression_45,6076851156134202-funny,FUNNY,SLEEP,True,False
+compression_45,665679691255517-funny,FUNNY,SLEEP,True,False
+compression_45,6785003963191703-funny,FUNNY,SLEEP,True,False
+compression_45,698074572125073-funny,FUNNY,MONEY1,True,False
+compression_45,7974891092059726-funny,FUNNY,CELLPHONE,True,False
+compression_45,9098984638767753-funny,FUNNY,SLEEP,True,False
+compression_45,008087702450223277-good,GOOD,GOOD,True,True
+compression_45,04311614622944249-good,GOOD,GOOD,True,True
+compression_45,1636907769941489-good,GOOD,GOOD,True,True
+compression_45,22413626372355933-good,GOOD,GOOD,True,True
+compression_45,5817237493367622-good,GOOD,GOOD,True,True
+compression_45,6449139793505076-good,GOOD,GOOD,True,True
+compression_45,6813680247909-good,GOOD,MONEY1,True,False
+compression_45,6983847344301657-good,GOOD,SLEEP,True,False
+compression_45,7699430066397663-good,GOOD,CELLPHONE,True,False
+compression_45,9338005039430839-good,GOOD,TAKE,True,False
+compression_45,9687874710872124-good,GOOD,MONEY1,True,False
+compression_45,971622461215417-good,GOOD,GOOD,True,True
+compression_45,10300467146849801-grow,GROW,GROW,True,True
+compression_45,19894911431161888-grow,GROW,GROW,True,True
+compression_45,23693065417975245-grow,GROW,MONEY1,True,False
+compression_45,2704691114024016-grow,GROW,STATE,True,False
+compression_45,36780783389399074-grow,GROW,GOOD,True,False
+compression_45,42782040658509835-grow,GROW,GROW,True,True
+compression_45,43206846757943707-grow,GROW,GOOD,True,False
+compression_45,4478546155350185-grow,GROW,MONEY1,True,False
+compression_45,45599095529254696-grow,GROW,GROW,True,True
+compression_45,5941349283407933-grow,GROW,GROW,True,True
+compression_45,8693330848301724-grow,GROW,GROW,True,True
+compression_45,8938106061888118-grow,GROW,GROW,True,True
+compression_45,9221437579945158-grow,GROW,MONEY1,True,False
+compression_45,16501735528077632-hello,HELLO,HELLO,True,True
+compression_45,1789715889624135-hello,HELLO,AMAZING,True,False
+compression_45,3283413810240037-hello,HELLO,FIREMAN2,True,False
+compression_45,5018242902938022-hello,HELLO,HELLO,True,True
+compression_45,5339916560192981-hello,HELLO,HELLO,True,True
+compression_45,5911924789322505-hello,HELLO,THINK,True,False
+compression_45,7027473793210652-hello,HELLO,HELLO,True,True
+compression_45,7076961883712545-hello,HELLO,THROW2,True,False
+compression_45,7472491282176557-hello,HELLO,HELLO,True,True
+compression_45,7648996670040624-hello,HELLO,BED1,True,False
+compression_45,8364377695946923-hello,HELLO,HELLO,True,True
+compression_45,9042145214602195-hello,HELLO,BED2,True,False
+compression_45,9203138462369036-hello,HELLO,HELLO,True,True
+compression_45,9441415075906014-hello,HELLO,HELLO,True,True
+compression_45,021273201795612096-honest,HONEST,FROM,True,False
+compression_45,05966294226109237-honest,HONEST,HONEST,True,True
+compression_45,07124756949280875-honest,HONEST,MILK2,True,False
+compression_45,11775239102850565-honest,HONEST,MONEY1,True,False
+compression_45,24622145055242983-honest,HONEST,HONEST,True,True
+compression_45,3043237694179217-honest,HONEST,HONEST,True,True
+compression_45,31100317832351365-honest,HONEST,HONEST,True,True
+compression_45,336316703924449-honest,HONEST,MONEY1,True,False
+compression_45,6755699533521777-honest,HONEST,HONEST,True,True
+compression_45,744556653605045-honest,HONEST,HONEST,True,True
+compression_45,8123638080996338-honest,HONEST,HONEST,True,True
+compression_45,9427860399005261-honest,HONEST,HONEST,True,True
+compression_45,07918650930286386-in,IN,IN,True,True
+compression_45,24023101240023603-in,IN,PRETTY,True,False
+compression_45,2995032434827616-in,IN,IN,True,True
+compression_45,3257385521054097-in,IN,IN,True,True
+compression_45,4077326811340336-in,IN,FROM,True,False
+compression_45,4395266319587732-in,IN,IN,True,True
+compression_45,6487692101118172-in,IN,IN,True,True
+compression_45,775587550020437-in,IN,IN,True,True
+compression_45,8738676983634444-in,IN,IN,True,True
+compression_45,9562392038387719-in,IN,IN,True,True
+compression_45,9804579791560171-in,IN,TAKE,True,False
+compression_45,06793339114876251-like,LIKE,MONEY1,True,False
+compression_45,07790071532440357-like,LIKE,TRANSFER,True,False
+compression_45,14992936899376108-like,LIKE,LIKE,True,True
+compression_45,5534005644089397-like,LIKE,IN,True,False
+compression_45,5814218831348728-like,LIKE,LIKE,True,True
+compression_45,618705132779968-like,LIKE,SLEEP,True,False
+compression_45,7341162668077774-like,LIKE,ME,True,False
+compression_45,754822541664977-like,LIKE,ME,True,False
+compression_45,8311673208101575-like,LIKE,LIKE,True,True
+compression_45,8940965995167087-like,LIKE,ME,True,False
+compression_45,9359906689689883-like,LIKE,MONEY1,True,False
+compression_45,9890231765881607-like,LIKE,LIKE,True,True
+compression_45,01737573342017562-lock,LOCK1,FROM,True,False
+compression_45,2505723348580138-lock,LOCK1,LOCK2,True,False
+compression_45,3236578861048194-lock,LOCK1,LOCK1,True,True
+compression_45,32441911620852726-lock,LOCK1,LOCK1,True,True
+compression_45,4153714591008735-lock,LOCK1,LOCK1,True,True
+compression_45,6031397118143422-lock,LOCK1,LOCK1,True,True
+compression_45,6308074528622889-lock,LOCK1,LOCK1,True,True
+compression_45,7280683399053265-lock,LOCK1,LOCK1,True,True
+compression_45,7823986821268818-lock,LOCK1,LOCK1,True,True
+compression_45,8008652725129142-lock,LOCK1,LOCK1,True,True
+compression_45,8461654509651795-lock,LOCK1,EFFECT,True,False
+compression_45,9048307249380734-lock,LOCK1,LOCK1,True,True
+compression_45,9775762322894266-lock,LOCK1,EFFECT,True,False
+compression_45,9829235261455356-lock,LOCK1,READ,True,False
+compression_45,04221143689849938-lock 2,LOCK2,MONEY1,True,False
+compression_45,1037401808949161-lock 2,LOCK2,LOCK2,True,True
+compression_45,2036937846086384-lock 2,LOCK2,LOCK2,True,True
+compression_45,35587187968082534-lock 2,LOCK2,IN,True,False
+compression_45,48125531932483545-lock 2,LOCK2,MONEY1,True,False
+compression_45,6385156834644499-lock 2,LOCK2,HONEST,True,False
+compression_45,6628308182846039-lock 2,LOCK2,LOCK2,True,True
+compression_45,9955860901851175-lock 2,LOCK2,LOCK1,True,False
+compression_45,10381427482643102-lock 3,LOCK3,LOCK3,True,True
+compression_45,28384461946019557-lock 3,LOCK3,MILK2,True,False
+compression_45,34070657821265127-lock 3,LOCK3,LOCK3,True,True
+compression_45,3965163310928186-lock 3,LOCK3,HELLO,True,False
+compression_45,46990916993526644-lock 3,LOCK3,BORED1,True,False
+compression_45,5268592516859316-lock 3,LOCK3,MILK2,True,False
+compression_45,5485132064587208-lock 3,LOCK3,LOCK3,True,True
+compression_45,6182035055663968-lock 3,LOCK3,FROM,True,False
+compression_45,7998942703054484-lock 3,LOCK3,AMAZING,True,False
+compression_45,8572101505941552-lock 3,LOCK3,STATE,True,False
+compression_45,8847763791008041-lock 3,LOCK3,LOCK3,True,True
+compression_45,94683783681536-lock 3,LOCK3,LOCK3,True,True
+compression_45,059398641585320267-me,ME,ME,True,True
+compression_45,08622704664772152-me,ME,GOOD,True,False
+compression_45,11091344459201657-me,ME,ME,True,True
+compression_45,1506254664622797-me,ME,FUNNY,True,False
+compression_45,16214681742267878-me,ME,YES,True,False
+compression_45,31080382328753453-me,ME,ME,True,True
+compression_45,4318620777117368-me,ME,HONEST,True,False
+compression_45,5289028229164205-me,ME,ME,True,True
+compression_45,5400816124395869-me,ME,ME,True,True
+compression_45,5834482146577376-me,ME,ME,True,True
+compression_45,5968816675394137-me,ME,COMPLAIN,True,False
+compression_45,8941049731507169-me,ME,IN,True,False
+compression_45,9101168111350384-me,ME,ME,True,True
+compression_45,05508431578415407-milk,MILK1,BOSS,True,False
+compression_45,05896891084959677-milk,MILK1,BOSS,True,False
+compression_45,07605700088382661-milk,MILK1,FROM,True,False
+compression_45,13840564937608724-milk,MILK1,MONEY2,True,False
+compression_45,4180054400928148-milk,MILK1,MONEY2,True,False
+compression_45,44681204092560045-milk,MILK1,FEW,True,False
+compression_45,6186153504167131-milk,MILK1,PROXIMALIZATION,True,False
+compression_45,6843278718682517-milk,MILK1,MILK1,True,True
+compression_45,7973737888203138-milk,MILK1,MILK1,True,True
+compression_45,8347150757772597-milk,MILK1,MILK1,True,True
+compression_45,8836734405063897-milk,MILK1,LIKE,True,False
+compression_45,10151980491901491-milk 2,MILK2,MILK2,True,True
+compression_45,20888016796878928-milk 2,MILK2,MILK2,True,True
+compression_45,24305385036313631-milk 2,MILK2,MILK2,True,True
+compression_45,32037141981026096-milk 2,MILK2,MILK2,True,True
+compression_45,3277962532056877-milk 2,MILK2,MILK2,True,True
+compression_45,400356235022832-milk 2,MILK2,MILK2,True,True
+compression_45,40693562690587415-milk 2,MILK2,MILK2,True,True
+compression_45,44428796347554167-milk 2,MILK2,MILK2,True,True
+compression_45,7285669729445197-milk 2,MILK2,MILK2,True,True
+compression_45,7718107633841029-milk 2,MILK2,MILK2,True,True
+compression_45,9247418128453402-milk 2,MILK2,BORED2,True,False
+compression_45,989198570889404-milk 2,MILK2,MILK2,True,True
+compression_45,03804573314016535-money,MONEY1,MONEY1,True,True
+compression_45,06874014137588702-money,MONEY1,MONEY1,True,True
+compression_45,1267097568238067-money,MONEY1,GOOD,True,False
+compression_45,2373609612308707-money,MONEY1,MONEY1,True,True
+compression_45,24474871303354728-money,MONEY1,MONEY1,True,True
+compression_45,30471262925487697-money,MONEY1,MONEY1,True,True
+compression_45,47706798454964705-money,MONEY1,MONEY1,True,True
+compression_45,48123866111508606-money,MONEY1,COMPLAIN,True,False
+compression_45,5497746471053726-money,MONEY1,MONEY1,True,True
+compression_45,8010307506102743-money,MONEY1,FROM,True,False
+compression_45,8459571459137494-money,MONEY1,MONEY1,True,True
+compression_45,8824792397081636-money,MONEY1,MONEY1,True,True
+compression_45,018835854358505655-money 2,MONEY2,FEW,True,False
+compression_45,029712965052663964-money 2,MONEY2,SLEEP,True,False
+compression_45,20364848936726365-money 2,MONEY2,SLEEP,True,False
+compression_45,21267206323016485-money 2,MONEY2,SLEEP,True,False
+compression_45,2555084103839649-money 2,MONEY2,YES,True,False
+compression_45,442426642403589-money 2,MONEY2,MONEY2,True,True
+compression_45,5010256625497389-money 2,MONEY2,FEW,True,False
+compression_45,5017698883320447-money 2,MONEY2,MONEY1,True,False
+compression_45,8461864474082759-money 2,MONEY2,MONEY2,True,True
+compression_45,8762598780854707-money 2,MONEY2,MONEY2,True,True
+compression_45,9270006580695103-money 2,MONEY2,MONEY2,True,True
+compression_45,9694361872774049-money 2,MONEY2,GROW,True,False
+compression_45,9910338773456979-money 2,MONEY2,MONEY2,True,True
+compression_45,056051276819172546-mother,MOTHER,WATER,True,False
+compression_45,08810573270861677-mother,MOTHER,BED2,True,False
+compression_45,14661507159729847-mother,MOTHER,MOTHER,True,True
+compression_45,2815788565679065-mother,MOTHER,FEW,True,False
+compression_45,4194600384314444-mother,MOTHER,MOTHER,True,True
+compression_45,513364294341683-mother,MOTHER,WATER,True,False
+compression_45,5512725423274552-mother,MOTHER,MOTHER,True,True
+compression_45,6448721666124038-mother,MOTHER,WATER,True,False
+compression_45,733944694272519-mother,MOTHER,MOTHER,True,True
+compression_45,7756454968574309-mother,MOTHER,HELLO,True,False
+compression_45,834993915476457-mother,MOTHER,MOTHER,True,True
+compression_45,839986126568294-mother,MOTHER,THINK,True,False
+compression_45,9402319659205312-mother,MOTHER,WATER,True,False
+compression_45,961721877875569-mother,MOTHER,GOOD,True,False
+compression_45,9976001720896484-mother,MOTHER,MOTHER,True,True
+compression_45,010132905782320956-pretty,PRETTY,WATER,True,False
+compression_45,018118859440344526-pretty,PRETTY,SLEEP,True,False
+compression_45,026292968098281966-pretty,PRETTY,SLEEP,True,False
+compression_45,13525331022211162-pretty,PRETTY,CELLPHONE,True,False
+compression_45,14993020083386077-pretty,PRETTY,PRETTY,True,True
+compression_45,2156452083383824-pretty,PRETTY,SLEEP,True,False
+compression_45,5036626107958495-pretty,PRETTY,COMPLAIN,True,False
+compression_45,5225846544457893-pretty,PRETTY,SLEEP,True,False
+compression_45,5646913105524691-pretty,PRETTY,SLEEP,True,False
+compression_45,7153451705206948-pretty,PRETTY,PRETTY,True,True
+compression_45,7596224532900506-pretty,PRETTY,PRETTY,True,True
+compression_45,9664433447701657-pretty,PRETTY,MONEY2,True,False
+compression_45,020168362734916512-proximalization,PROXIMALIZATION,PROXIMALIZATION,True,True
+compression_45,027446246836136057-proximalization,PROXIMALIZATION,HELLO,True,False
+compression_45,05754736898799684-proximalization,PROXIMALIZATION,TRANSFER,True,False
+compression_45,14883062294095195-proximalization,PROXIMALIZATION,PROXIMALIZATION,True,True
+compression_45,2728778520052795-proximalization,PROXIMALIZATION,PROXIMALIZATION,True,True
+compression_45,40686349710767433-proximalization,PROXIMALIZATION,PROXIMALIZATION,True,True
+compression_45,4882992036200968-proximalization,PROXIMALIZATION,LOCK2,True,False
+compression_45,7541798500875414-proximalization,PROXIMALIZATION,STATE,True,False
+compression_45,7978966409741841-proximalization,PROXIMALIZATION,PROXIMALIZATION,True,True
+compression_45,8978587553547352-proximalization,PROXIMALIZATION,PROXIMALIZATION,True,True
+compression_45,9722921998418745-proximalization,PROXIMALIZATION,IN,True,False
+compression_45,01622503354860405-puzzled,PUZZLED,BED2,True,False
+compression_45,1047974272199772-puzzled,PUZZLED,PUZZLED,True,True
+compression_45,13405881824185117-puzzled,PUZZLED,PUZZLED,True,True
+compression_45,20750854556741483-puzzled,PUZZLED,SLEEP,True,False
+compression_45,2706946530760075-puzzled,PUZZLED,PUZZLED,True,True
+compression_45,3293040329251744-puzzled,PUZZLED,FIREMAN2,True,False
+compression_45,35449653931136615-puzzled,PUZZLED,PUZZLED,True,True
+compression_45,4119573667019625-puzzled,PUZZLED,YES,True,False
+compression_45,4250569199107541-puzzled,PUZZLED,PUZZLED,True,True
+compression_45,49036680227076035-puzzled,PUZZLED,FIREMAN2,True,False
+compression_45,8434813746072627-puzzled,PUZZLED,PUZZLED,True,True
+compression_45,929892595638057-puzzled,PUZZLED,THINK,True,False
+compression_45,06836612476374282-read,READ,EFFECT,True,False
+compression_45,10439418782525745-read,READ,FROM,True,False
+compression_45,11695712459013086-read,READ,MONEY2,True,False
+compression_45,3363898293845027-read,READ,THROW1,True,False
+compression_45,3372554058959365-read,READ,MILK2,True,False
+compression_45,44835657742775226-read,READ,READ,True,True
+compression_45,6024023486827315-read,READ,FEW,True,False
+compression_45,6264899046227357-read,READ,BED2,True,False
+compression_45,7179257483743249-read,READ,READ,True,True
+compression_45,8679847374335452-read,READ,READ,True,True
+compression_45,8703954060284524-read,READ,MONEY1,True,False
+compression_45,920002573608864-read,READ,MONEY1,True,False
+compression_45,9985068116144047-read,READ,READ,True,True
+compression_45,00792407895198255-sleep,SLEEP,SLEEP,True,True
+compression_45,08177526594355822-sleep,SLEEP,SLEEP,True,True
+compression_45,2139029309275231-sleep,SLEEP,SLEEP,True,True
+compression_45,2281067908916985-sleep,SLEEP,SLEEP,True,True
+compression_45,4723150678110435-sleep,SLEEP,SLEEP,True,True
+compression_45,4923077555439661-sleep,SLEEP,SLEEP,True,True
+compression_45,6537841190153333-sleep,SLEEP,SLEEP,True,True
+compression_45,7096733878911947-sleep,SLEEP,FEW,True,False
+compression_45,8198688477414202-sleep,SLEEP,PROXIMALIZATION,True,False
+compression_45,8841729385815713-sleep,SLEEP,SLEEP,True,True
+compression_45,8909948723540735-sleep,SLEEP,WATER,True,False
+compression_45,983844511939516-sleep,SLEEP,SLEEP,True,True
+compression_45,03511376661595733-state,STATE,STATE,True,True
+compression_45,1040803918886768-state,STATE,MONEY1,True,False
+compression_45,17524794178210668-state,STATE,STATE,True,True
+compression_45,18271197123208793-state,STATE,BED2,True,False
+compression_45,3788833575126329-state,STATE,STATE,True,True
+compression_45,4694461474234821-state,STATE,LOCK3,True,False
+compression_45,5794003489597817-state,STATE,BED2,True,False
+compression_45,697826811512068-state,STATE,BED2,True,False
+compression_45,7303575716454376-state,STATE,BED2,True,False
+compression_45,7564204869324316-state,STATE,STATE,True,True
+compression_45,874537940433896-state,STATE,STATE,True,True
+compression_45,04929006384894241-suspect,SUSPECT,THINK,True,False
+compression_45,0802732750527857-suspect,SUSPECT,THINK,True,False
+compression_45,1106625176205549-suspect,SUSPECT,THROW1,True,False
+compression_45,24352579944100605-suspect,SUSPECT,THINK,True,False
+compression_45,270548050578717-suspect,SUSPECT,YES,True,False
+compression_45,27639576523965825-suspect,SUSPECT,THINK,True,False
+compression_45,3088780257974417-suspect,SUSPECT,FUNNY,True,False
+compression_45,38371098487769073-suspect,SUSPECT,SUSPECT,True,True
+compression_45,3971637067514109-suspect,SUSPECT,FIREMAN2,True,False
+compression_45,4415722041019188-suspect,SUSPECT,YES,True,False
+compression_45,5087907176577109-suspect,SUSPECT,THINK,True,False
+compression_45,5388611099362861-suspect,SUSPECT,SUSPECT,True,True
+compression_45,5952691413724642-suspect,SUSPECT,HELLO,True,False
+compression_45,9206328656393465-suspect,SUSPECT,HELLO,True,False
+compression_45,35777208522732096-take,TAKE,TAKE,True,True
+compression_45,3863873468220538-take,TAKE,TAKE,True,True
+compression_45,4194556507610132-take,TAKE,TAKE,True,True
+compression_45,4733713256209504-take,TAKE,SLEEP,True,False
+compression_45,5432804607364146-take,TAKE,LOCK1,True,False
+compression_45,5617280048659572-take,TAKE,TAKE,True,True
+compression_45,6131249808179218-take,TAKE,TAKE,True,True
+compression_45,6908254835180958-take,TAKE,LOCK1,True,False
+compression_45,7990752827994236-take,TAKE,THROW2,True,False
+compression_45,9119549170580481-take,TAKE,TAKE,True,True
+compression_45,938121928998171-take,TAKE,ME,True,False
+compression_45,06170286063004182-think,THINK,FROM,True,False
+compression_45,08518084784288305-think,THINK,THINK,True,True
+compression_45,4478704526203494-think,THINK,THINK,True,True
+compression_45,5556596744977407-think,THINK,THINK,True,True
+compression_45,5965960580596394-think,THINK,SUSPECT,True,False
+compression_45,7763349468767458-think,THINK,THINK,True,True
+compression_45,7815332110154865-think,THINK,THINK,True,True
+compression_45,8178850636707293-think,THINK,THINK,True,True
+compression_45,8410803588889355-think,THINK,CELLPHONE,True,False
+compression_45,8569232579936605-think,THINK,THINK,True,True
+compression_45,9182418417855749-think,THINK,THINK,True,True
+compression_45,9516214129149208-think,THINK,CELLPHONE,True,False
+compression_45,005696856133584172-throw,THROW1,CELLPHONE,True,False
+compression_45,2106879577968408-throw,THROW1,YES,True,False
+compression_45,27452022146018185-throw,THROW1,AMAZING,True,False
+compression_45,2961907544324851-throw,THROW1,THROW1,True,True
+compression_45,42349382103692634-throw,THROW1,YES,True,False
+compression_45,4747205014628586-throw,THROW1,BED2,True,False
+compression_45,5411137791196174-throw,THROW1,BED2,True,False
+compression_45,5413192985560937-throw,THROW1,HELLO,True,False
+compression_45,5560196321217388-throw,THROW1,MONEY2,True,False
+compression_45,576265465599193-throw,THROW1,BOSS,True,False
+compression_45,6948437877780458-throw,THROW1,LOCK2,True,False
+compression_45,7464426614248485-throw,THROW1,LIKE,True,False
+compression_45,9549461643109531-throw,THROW1,THROW1,True,True
+compression_45,24115745665442145-throw 2,THROW2,THROW2,True,True
+compression_45,25235156632490874-throw 2,THROW2,THROW2,True,True
+compression_45,39179514340711363-throw 2,THROW2,THROW2,True,True
+compression_45,43082027969479775-throw 2,THROW2,THROW2,True,True
+compression_45,5158933850074598-throw 2,THROW2,THROW2,True,True
+compression_45,5469295803118714-throw 2,THROW2,SLEEP,True,False
+compression_45,5864467346018862-throw 2,THROW2,THROW2,True,True
+compression_45,6969101015451555-throw 2,THROW2,THROW2,True,True
+compression_45,7285535544749062-throw 2,THROW2,BED2,True,False
+compression_45,7869215093173849-throw 2,THROW2,HELLO,True,False
+compression_45,8559216951209667-throw 2,THROW2,HELLO,True,False
+compression_45,8848193364363519-throw 2,THROW2,FEW,True,False
+compression_45,9084814148516305-throw 2,THROW2,MILK1,True,False
+compression_45,10952554539506631-tongue,TONGUE,PRETTY,True,False
+compression_45,16538366877078858-tongue,TONGUE,TONGUE,True,True
+compression_45,18793572427530347-tongue,TONGUE,SUSPECT,True,False
+compression_45,3180818311436544-tongue,TONGUE,TONGUE,True,True
+compression_45,43750843655956917-tongue,TONGUE,TONGUE,True,True
+compression_45,44185907261489477-tongue,TONGUE,TONGUE,True,True
+compression_45,5322853783203081-tongue,TONGUE,TONGUE,True,True
+compression_45,66732158236899-tongue,TONGUE,TONGUE,True,True
+compression_45,8437488963585511-tongue,TONGUE,TONGUE,True,True
+compression_45,9066607607927726-tongue,TONGUE,TONGUE,True,True
+compression_45,9388164161732007-tongue,TONGUE,TONGUE,True,True
+compression_45,14783178666202978-transfer,TRANSFER,WATER,True,False
+compression_45,20980902919938638-transfer,TRANSFER,FEW,True,False
+compression_45,31680385666705835-transfer,TRANSFER,BORED2,True,False
+compression_45,36673377111332806-transfer,TRANSFER,TRANSFER,True,True
+compression_45,45548435897858-transfer,TRANSFER,TRANSFER,True,True
+compression_45,4970823966591311-transfer,TRANSFER,PRETTY,True,False
+compression_45,5506556109200023-transfer,TRANSFER,PROXIMALIZATION,True,False
+compression_45,5906631725173419-transfer,TRANSFER,TRANSFER,True,True
+compression_45,6306864386345432-transfer,TRANSFER,THROW2,True,False
+compression_45,707774891921211-transfer,TRANSFER,WATER,True,False
+compression_45,8944236373969525-transfer,TRANSFER,BOSS,True,False
+compression_45,9496414283485668-transfer,TRANSFER,TRANSFER,True,True
+compression_45,9836563509263547-transfer,TRANSFER,BED2,True,False
+compression_45,0032949557328998402-water,WATER,WATER,True,True
+compression_45,25669396550888335-water,WATER,SLEEP,True,False
+compression_45,28568822555970064-water,WATER,WATER,True,True
+compression_45,41194332281860335-water,WATER,WATER,True,True
+compression_45,4408911106822304-water,WATER,WATER,True,True
+compression_45,5521352697044284-water,WATER,WATER,True,True
+compression_45,6252432727581858-water,WATER,WATER,True,True
+compression_45,6604106363350253-water,WATER,WATER,True,True
+compression_45,7006268761752481-water,WATER,WATER,True,True
+compression_45,7705639151800205-water,WATER,WATER,True,True
+compression_45,8633906244621417-water,WATER,WATER,True,True
+compression_45,9541613491243199-water,WATER,WATER,True,True
+compression_45,029563612799205163-yes,YES,YES,True,True
+compression_45,05574938180658928-yes,YES,MILK2,True,False
+compression_45,09905526235759088-yes,YES,MONEY1,True,False
+compression_45,41279108584600577-yes,YES,YES,True,True
+compression_45,5327840336837257-yes,YES,MILK1,True,False
+compression_45,541403296602635-yes,YES,YES,True,True
+compression_45,7199652013477922-yes,YES,YES,True,True
+compression_45,7442618628569746-yes,YES,YES,True,True
+compression_45,9605571410103191-yes,YES,YES,True,True
+compression_45,9782863224987515-yes,YES,MONEY1,True,False
+compression_47,007936758801010857-amazing,AMAZING,PRETTY,True,False
+compression_47,028767628097788878-amazing,AMAZING,PRETTY,True,False
+compression_47,23954470722547194-amazing,AMAZING,SLEEP,True,False
+compression_47,4176254225382341-amazing,AMAZING,AMAZING,True,True
+compression_47,43375070344921074-amazing,AMAZING,MONEY2,True,False
+compression_47,6392035772297566-amazing,AMAZING,AMAZING,True,True
+compression_47,7384953838614148-amazing,AMAZING,CELLPHONE,True,False
+compression_47,851486103891147-amazing,AMAZING,MONEY1,True,False
+compression_47,9181228758488049-amazing,AMAZING,FUNNY,True,False
+compression_47,9361496168890913-amazing,AMAZING,GOOD,True,False
+compression_47,961710867146208-amazing,AMAZING,SUSPECT,True,False
+compression_47,010505572845943778-bed,BED1,BED2,True,False
+compression_47,2408420538926983-bed,BED1,BED1,True,True
+compression_47,364470520343124-bed,BED1,HELLO,True,False
+compression_47,38078046724800196-bed,BED1,BED2,True,False
+compression_47,39343633777497744-bed,BED1,BED1,True,True
+compression_47,5210609441885852-bed,BED1,BED1,True,True
+compression_47,586395817126711-bed,BED1,BED1,True,True
+compression_47,6529066037089684-bed,BED1,HELLO,True,False
+compression_47,7041456864385043-bed,BED1,THINK,True,False
+compression_47,7504571212627438-bed,BED1,BED2,True,False
+compression_47,8157297751263874-bed,BED1,BED2,True,False
+compression_47,833013532810184-bed,BED1,BED1,True,True
+compression_47,9527007531687322-bed,BED1,AMAZING,True,False
+compression_47,2767301605274206-bed 2,BED2,BED2,True,True
+compression_47,27766510578240666-bed 2,BED2,BED2,True,True
+compression_47,39391120246843614-bed 2,BED2,BED2,True,True
+compression_47,5350432124376727-bed 2,BED2,BED2,True,True
+compression_47,5803380844903856-bed 2,BED2,BED2,True,True
+compression_47,5860298500998569-bed 2,BED2,BED2,True,True
+compression_47,7189489923194294-bed 2,BED2,BED2,True,True
+compression_47,7325110500516043-bed 2,BED2,BED2,True,True
+compression_47,7523828240380874-bed 2,BED2,BED2,True,True
+compression_47,830537237619974-bed 2,BED2,BED2,True,True
+compression_47,860063381086841-bed 2,BED2,HELLO,True,False
+compression_47,9351465869786617-bed 2,BED2,BED2,True,True
+compression_47,3311081072929116-bored,BORED1,PRETTY,True,False
+compression_47,4228766876363488-bored,BORED1,BORED1,True,True
+compression_47,5727887174123181-bored,BORED1,AMAZING,True,False
+compression_47,6873760036004362-bored,BORED1,WATER,True,False
+compression_47,7269616422413365-bored,BORED1,FROM,True,False
+compression_47,736388482033409-bored,BORED1,BORED1,True,True
+compression_47,7400333807571178-bored,BORED1,BORED1,True,True
+compression_47,780246156739028-bored,BORED1,CELLPHONE,True,False
+compression_47,7854135546075423-bored,BORED1,BORED1,True,True
+compression_47,8033433711387299-bored,BORED1,SLEEP,True,False
+compression_47,814674206657146-bored,BORED1,BORED1,True,True
+compression_47,9319940949549748-bored,BORED1,BORED1,True,True
+compression_47,02237665483223239-bored 2,BORED2,LOCK3,True,False
+compression_47,231775767417008-bored 2,BORED2,BORED2,True,True
+compression_47,38922228435710293-bored 2,BORED2,BORED2,True,True
+compression_47,4314489740445937-bored 2,BORED2,BORED2,True,True
+compression_47,4921345133226718-bored 2,BORED2,BORED2,True,True
+compression_47,5463571548087289-bored 2,BORED2,BORED2,True,True
+compression_47,5846810451440805-bored 2,BORED2,BORED2,True,True
+compression_47,6498346474587133-bored 2,BORED2,LOCK3,True,False
+compression_47,7135165350901245-bored 2,BORED2,BORED2,True,True
+compression_47,9385056150640088-bored 2,BORED2,BORED2,True,True
+compression_47,9687876661540529-bored 2,BORED2,BORED2,True,True
+compression_47,05700961958389228-boss,BOSS,HELLO,True,False
+compression_47,12615641082168816-boss,BOSS,BOSS,True,True
+compression_47,27415951606415767-boss,BOSS,BOSS,True,True
+compression_47,3075859870885165-boss,BOSS,MILK1,True,False
+compression_47,4202940494303924-boss,BOSS,BOSS,True,True
+compression_47,6227751400757471-boss,BOSS,MONEY2,True,False
+compression_47,6943977137024688-boss,BOSS,THROW2,True,False
+compression_47,7713345169788448-boss,BOSS,YES,True,False
+compression_47,8421186263442344-boss,BOSS,BOSS,True,True
+compression_47,8762740499189581-boss,BOSS,MILK1,True,False
+compression_47,8869132986492376-boss,BOSS,BOSS,True,True
+compression_47,8878915940214986-boss,BOSS,AMAZING,True,False
+compression_47,006127389015977647-cellphone,CELLPHONE,HELLO,True,False
+compression_47,07116050113515926-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_47,1038454554769126-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_47,22431819253327867-cellphone,CELLPHONE,SLEEP,True,False
+compression_47,2822907509999888-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_47,6432542568758886-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_47,6822817271746731-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_47,6867723264068031-cellphone,CELLPHONE,HELLO,True,False
+compression_47,7894086948387891-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_47,8800624959631007-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_47,8843605707149429-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_47,9108827774907267-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_47,046540984455033296-complain,COMPLAIN,COMPLAIN,True,True
+compression_47,07284946748821253-complain,COMPLAIN,READ,True,False
+compression_47,11815972900222538-complain,COMPLAIN,GROW,True,False
+compression_47,27402223869138886-complain,COMPLAIN,COMPLAIN,True,True
+compression_47,28648977039986634-complain,COMPLAIN,COMPLAIN,True,True
+compression_47,30740749175062376-complain,COMPLAIN,ME,True,False
+compression_47,3735852275079681-complain,COMPLAIN,COMPLAIN,True,True
+compression_47,478155971211921-complain,COMPLAIN,COMPLAIN,True,True
+compression_47,5271706305567723-complain,COMPLAIN,COMPLAIN,True,True
+compression_47,6043440954224657-complain,COMPLAIN,COMPLAIN,True,True
+compression_47,6094287713997724-complain,COMPLAIN,COMPLAIN,True,True
+compression_47,7621589722406403-complain,COMPLAIN,COMPLAIN,True,True
+compression_47,83281939013372-complain,COMPLAIN,COMPLAIN,True,True
+compression_47,04246760132732286-effect,EFFECT,EFFECT,True,True
+compression_47,17112487789600683-effect,EFFECT,EFFECT,True,True
+compression_47,19587937806764666-effect,EFFECT,IN,True,False
+compression_47,23618261645852834-effect,EFFECT,EFFECT,True,True
+compression_47,36051757587163547-effect,EFFECT,MONEY1,True,False
+compression_47,4782219591267236-effect,EFFECT,EFFECT,True,True
+compression_47,5302301241356766-effect,EFFECT,LOCK1,True,False
+compression_47,5602658560824378-effect,EFFECT,EFFECT,True,True
+compression_47,6792434617023917-effect,EFFECT,LOCK2,True,False
+compression_47,7746322924061295-effect,EFFECT,LOCK2,True,False
+compression_47,85041718521198-effect,EFFECT,ME,True,False
+compression_47,9000364498274309-effect,EFFECT,TRANSFER,True,False
+compression_47,04811473584388826-few,FEW,FIREMAN1,True,False
+compression_47,3676004160452242-few,FEW,MONEY1,True,False
+compression_47,49089897134054294-few,FEW,HELLO,True,False
+compression_47,5240521827757312-few,FEW,COMPLAIN,True,False
+compression_47,5843382799934238-few,FEW,FEW,True,True
+compression_47,6469023733592276-few,FEW,SLEEP,True,False
+compression_47,7365666114534664-few,FEW,FEW,True,True
+compression_47,7581636047431053-few,FEW,FEW,True,True
+compression_47,771838502318478-few,FEW,FEW,True,True
+compression_47,8678843065070294-few,FEW,FEW,True,True
+compression_47,8967787698887613-few,FEW,CELLPHONE,True,False
+compression_47,9202748967859651-few,FEW,COMPLAIN,True,False
+compression_47,9243821576552336-few,FEW,FEW,True,True
+compression_47,09041344178283772-fireman,FIREMAN1,HELLO,True,False
+compression_47,1233533829512996-fireman,FIREMAN1,FIREMAN1,True,True
+compression_47,2294892331442393-fireman,FIREMAN1,TRANSFER,True,False
+compression_47,2646697113787462-fireman,FIREMAN1,FIREMAN1,True,True
+compression_47,2845456376015394-fireman,FIREMAN1,HELLO,True,False
+compression_47,31366579240400694-fireman,FIREMAN1,FIREMAN1,True,True
+compression_47,36642644361014165-fireman,FIREMAN1,PROXIMALIZATION,True,False
+compression_47,3743536183616982-fireman,FIREMAN1,BORED1,True,False
+compression_47,3766939939521712-fireman,FIREMAN1,FIREMAN1,True,True
+compression_47,5465231028341722-fireman,FIREMAN1,BORED2,True,False
+compression_47,6255395385548708-fireman,FIREMAN1,FROM,True,False
+compression_47,6426319533763849-fireman,FIREMAN1,FIREMAN2,True,False
+compression_47,7699064060950205-fireman,FIREMAN1,FIREMAN1,True,True
+compression_47,07038379399661299-fireman 2,FIREMAN2,FIREMAN1,True,False
+compression_47,17297550021811814-fireman 2,FIREMAN2,FROM,True,False
+compression_47,44509074722331055-fireman 2,FIREMAN2,HELLO,True,False
+compression_47,5016054921983975-fireman 2,FIREMAN2,FIREMAN2,True,True
+compression_47,5592210775195268-fireman 2,FIREMAN2,FIREMAN2,True,True
+compression_47,562399553383828-fireman 2,FIREMAN2,FIREMAN1,True,False
+compression_47,5830929102831006-fireman 2,FIREMAN2,FIREMAN1,True,False
+compression_47,6438858360369129-fireman 2,FIREMAN2,FIREMAN1,True,False
+compression_47,8971710471947116-fireman 2,FIREMAN2,FIREMAN2,True,True
+compression_47,9231991494197995-fireman 2,FIREMAN2,FIREMAN1,True,False
+compression_47,9379007355792142-fireman 2,FIREMAN2,HELLO,True,False
+compression_47,9424915356269774-fireman 2,FIREMAN2,FIREMAN1,True,False
+compression_47,9442420023455231-fireman 2,FIREMAN2,PUZZLED,True,False
+compression_47,05213941696644975-from,FROM,FROM,True,True
+compression_47,22962898136957977-from,FROM,FROM,True,True
+compression_47,3981905732322184-from,FROM,STATE,True,False
+compression_47,5178112383566407-from,FROM,MONEY1,True,False
+compression_47,5968956337805873-from,FROM,FROM,True,True
+compression_47,6554499134521157-from,FROM,MILK2,True,False
+compression_47,7916495735966247-from,FROM,MONEY1,True,False
+compression_47,7982624362084811-from,FROM,LOCK1,True,False
+compression_47,8404819259670608-from,FROM,FROM,True,True
+compression_47,8590674171860304-from,FROM,FROM,True,True
+compression_47,9105172955066261-from,FROM,FROM,True,True
+compression_47,9282858815950668-from,FROM,FROM,True,True
+compression_47,16960262089159572-funny,FUNNY,WATER,True,False
+compression_47,3236169782056022-funny,FUNNY,FUNNY,True,True
+compression_47,3388256543046215-funny,FUNNY,MONEY2,True,False
+compression_47,40898801268451423-funny,FUNNY,TONGUE,True,False
+compression_47,5008197933506486-funny,FUNNY,TRANSFER,True,False
+compression_47,5062514169396015-funny,FUNNY,TONGUE,True,False
+compression_47,6076851156134202-funny,FUNNY,CELLPHONE,True,False
+compression_47,665679691255517-funny,FUNNY,BOSS,True,False
+compression_47,6785003963191703-funny,FUNNY,FUNNY,True,True
+compression_47,698074572125073-funny,FUNNY,TONGUE,True,False
+compression_47,7974891092059726-funny,FUNNY,CELLPHONE,True,False
+compression_47,9098984638767753-funny,FUNNY,SLEEP,True,False
+compression_47,008087702450223277-good,GOOD,GOOD,True,True
+compression_47,04311614622944249-good,GOOD,GOOD,True,True
+compression_47,1636907769941489-good,GOOD,GOOD,True,True
+compression_47,22413626372355933-good,GOOD,GROW,True,False
+compression_47,5817237493367622-good,GOOD,COMPLAIN,True,False
+compression_47,6449139793505076-good,GOOD,GOOD,True,True
+compression_47,6813680247909-good,GOOD,MONEY1,True,False
+compression_47,6983847344301657-good,GOOD,SLEEP,True,False
+compression_47,7699430066397663-good,GOOD,ME,True,False
+compression_47,9338005039430839-good,GOOD,PRETTY,True,False
+compression_47,9687874710872124-good,GOOD,FEW,True,False
+compression_47,971622461215417-good,GOOD,SLEEP,True,False
+compression_47,10300467146849801-grow,GROW,GROW,True,True
+compression_47,19894911431161888-grow,GROW,BORED1,True,False
+compression_47,23693065417975245-grow,GROW,MONEY1,True,False
+compression_47,2704691114024016-grow,GROW,MILK2,True,False
+compression_47,36780783389399074-grow,GROW,GOOD,True,False
+compression_47,42782040658509835-grow,GROW,GROW,True,True
+compression_47,43206846757943707-grow,GROW,GOOD,True,False
+compression_47,4478546155350185-grow,GROW,GROW,True,True
+compression_47,45599095529254696-grow,GROW,GROW,True,True
+compression_47,5941349283407933-grow,GROW,GROW,True,True
+compression_47,8693330848301724-grow,GROW,ME,True,False
+compression_47,8938106061888118-grow,GROW,GROW,True,True
+compression_47,9221437579945158-grow,GROW,GROW,True,True
+compression_47,16501735528077632-hello,HELLO,HELLO,True,True
+compression_47,1789715889624135-hello,HELLO,BORED2,True,False
+compression_47,3283413810240037-hello,HELLO,HELLO,True,True
+compression_47,5018242902938022-hello,HELLO,HELLO,True,True
+compression_47,5339916560192981-hello,HELLO,BORED2,True,False
+compression_47,5911924789322505-hello,HELLO,THINK,True,False
+compression_47,7027473793210652-hello,HELLO,HELLO,True,True
+compression_47,7076961883712545-hello,HELLO,THROW2,True,False
+compression_47,7472491282176557-hello,HELLO,HELLO,True,True
+compression_47,7648996670040624-hello,HELLO,HELLO,True,True
+compression_47,8364377695946923-hello,HELLO,HELLO,True,True
+compression_47,9042145214602195-hello,HELLO,,False,False
+compression_47,9203138462369036-hello,HELLO,FIREMAN1,True,False
+compression_47,9441415075906014-hello,HELLO,AMAZING,True,False
+compression_47,021273201795612096-honest,HONEST,SLEEP,True,False
+compression_47,05966294226109237-honest,HONEST,HONEST,True,True
+compression_47,07124756949280875-honest,HONEST,MONEY1,True,False
+compression_47,11775239102850565-honest,HONEST,MONEY1,True,False
+compression_47,24622145055242983-honest,HONEST,HONEST,True,True
+compression_47,3043237694179217-honest,HONEST,HONEST,True,True
+compression_47,31100317832351365-honest,HONEST,HONEST,True,True
+compression_47,336316703924449-honest,HONEST,GROW,True,False
+compression_47,6755699533521777-honest,HONEST,MONEY1,True,False
+compression_47,744556653605045-honest,HONEST,HONEST,True,True
+compression_47,8123638080996338-honest,HONEST,HONEST,True,True
+compression_47,9427860399005261-honest,HONEST,HONEST,True,True
+compression_47,07918650930286386-in,IN,IN,True,True
+compression_47,24023101240023603-in,IN,LOCK3,True,False
+compression_47,2995032434827616-in,IN,IN,True,True
+compression_47,3257385521054097-in,IN,AMAZING,True,False
+compression_47,4077326811340336-in,IN,FROM,True,False
+compression_47,4395266319587732-in,IN,LOCK1,True,False
+compression_47,6487692101118172-in,IN,IN,True,True
+compression_47,775587550020437-in,IN,IN,True,True
+compression_47,8738676983634444-in,IN,IN,True,True
+compression_47,9562392038387719-in,IN,IN,True,True
+compression_47,9804579791560171-in,IN,MONEY1,True,False
+compression_47,06793339114876251-like,LIKE,LIKE,True,True
+compression_47,07790071532440357-like,LIKE,MONEY1,True,False
+compression_47,14992936899376108-like,LIKE,LIKE,True,True
+compression_47,5534005644089397-like,LIKE,SUSPECT,True,False
+compression_47,5814218831348728-like,LIKE,ME,True,False
+compression_47,618705132779968-like,LIKE,MONEY2,True,False
+compression_47,7341162668077774-like,LIKE,ME,True,False
+compression_47,754822541664977-like,LIKE,ME,True,False
+compression_47,8311673208101575-like,LIKE,LIKE,True,True
+compression_47,8940965995167087-like,LIKE,ME,True,False
+compression_47,9359906689689883-like,LIKE,TONGUE,True,False
+compression_47,9890231765881607-like,LIKE,LIKE,True,True
+compression_47,01737573342017562-lock,LOCK1,MONEY1,True,False
+compression_47,2505723348580138-lock,LOCK1,LOCK2,True,False
+compression_47,3236578861048194-lock,LOCK1,LOCK1,True,True
+compression_47,32441911620852726-lock,LOCK1,LOCK1,True,True
+compression_47,4153714591008735-lock,LOCK1,LOCK1,True,True
+compression_47,6031397118143422-lock,LOCK1,LOCK1,True,True
+compression_47,6308074528622889-lock,LOCK1,COMPLAIN,True,False
+compression_47,7280683399053265-lock,LOCK1,LOCK1,True,True
+compression_47,7823986821268818-lock,LOCK1,LOCK1,True,True
+compression_47,8008652725129142-lock,LOCK1,LOCK3,True,False
+compression_47,8461654509651795-lock,LOCK1,BED2,True,False
+compression_47,9048307249380734-lock,LOCK1,LOCK1,True,True
+compression_47,9775762322894266-lock,LOCK1,LOCK1,True,True
+compression_47,9829235261455356-lock,LOCK1,MONEY1,True,False
+compression_47,04221143689849938-lock 2,LOCK2,MONEY1,True,False
+compression_47,1037401808949161-lock 2,LOCK2,LOCK2,True,True
+compression_47,2036937846086384-lock 2,LOCK2,LOCK2,True,True
+compression_47,35587187968082534-lock 2,LOCK2,IN,True,False
+compression_47,48125531932483545-lock 2,LOCK2,WATER,True,False
+compression_47,6385156834644499-lock 2,LOCK2,LOCK3,True,False
+compression_47,6628308182846039-lock 2,LOCK2,LOCK2,True,True
+compression_47,9955860901851175-lock 2,LOCK2,IN,True,False
+compression_47,10381427482643102-lock 3,LOCK3,MILK2,True,False
+compression_47,28384461946019557-lock 3,LOCK3,MILK2,True,False
+compression_47,34070657821265127-lock 3,LOCK3,LOCK3,True,True
+compression_47,3965163310928186-lock 3,LOCK3,HELLO,True,False
+compression_47,46990916993526644-lock 3,LOCK3,MILK2,True,False
+compression_47,5268592516859316-lock 3,LOCK3,FROM,True,False
+compression_47,5485132064587208-lock 3,LOCK3,LOCK3,True,True
+compression_47,6182035055663968-lock 3,LOCK3,FROM,True,False
+compression_47,7998942703054484-lock 3,LOCK3,AMAZING,True,False
+compression_47,8572101505941552-lock 3,LOCK3,READ,True,False
+compression_47,8847763791008041-lock 3,LOCK3,LOCK3,True,True
+compression_47,94683783681536-lock 3,LOCK3,LOCK3,True,True
+compression_47,059398641585320267-me,ME,ME,True,True
+compression_47,08622704664772152-me,ME,ME,True,True
+compression_47,11091344459201657-me,ME,ME,True,True
+compression_47,1506254664622797-me,ME,BORED2,True,False
+compression_47,16214681742267878-me,ME,PROXIMALIZATION,True,False
+compression_47,31080382328753453-me,ME,ME,True,True
+compression_47,4318620777117368-me,ME,HONEST,True,False
+compression_47,5289028229164205-me,ME,LIKE,True,False
+compression_47,5400816124395869-me,ME,COMPLAIN,True,False
+compression_47,5834482146577376-me,ME,LIKE,True,False
+compression_47,5968816675394137-me,ME,TRANSFER,True,False
+compression_47,8941049731507169-me,ME,,False,False
+compression_47,9101168111350384-me,ME,ME,True,True
+compression_47,05508431578415407-milk,MILK1,BOSS,True,False
+compression_47,05896891084959677-milk,MILK1,BOSS,True,False
+compression_47,07605700088382661-milk,MILK1,FROM,True,False
+compression_47,13840564937608724-milk,MILK1,MONEY2,True,False
+compression_47,4180054400928148-milk,MILK1,FROM,True,False
+compression_47,44681204092560045-milk,MILK1,LOCK1,True,False
+compression_47,6186153504167131-milk,MILK1,MONEY2,True,False
+compression_47,6843278718682517-milk,MILK1,MONEY2,True,False
+compression_47,7973737888203138-milk,MILK1,MILK1,True,True
+compression_47,8347150757772597-milk,MILK1,FUNNY,True,False
+compression_47,8836734405063897-milk,MILK1,FEW,True,False
+compression_47,10151980491901491-milk 2,MILK2,MILK2,True,True
+compression_47,20888016796878928-milk 2,MILK2,MILK2,True,True
+compression_47,24305385036313631-milk 2,MILK2,MILK2,True,True
+compression_47,32037141981026096-milk 2,MILK2,MILK2,True,True
+compression_47,3277962532056877-milk 2,MILK2,MILK2,True,True
+compression_47,400356235022832-milk 2,MILK2,MILK2,True,True
+compression_47,40693562690587415-milk 2,MILK2,MILK2,True,True
+compression_47,44428796347554167-milk 2,MILK2,MILK2,True,True
+compression_47,7285669729445197-milk 2,MILK2,MILK2,True,True
+compression_47,7718107633841029-milk 2,MILK2,MILK2,True,True
+compression_47,9247418128453402-milk 2,MILK2,CELLPHONE,True,False
+compression_47,989198570889404-milk 2,MILK2,MILK2,True,True
+compression_47,03804573314016535-money,MONEY1,MONEY1,True,True
+compression_47,06874014137588702-money,MONEY1,MONEY1,True,True
+compression_47,1267097568238067-money,MONEY1,GOOD,True,False
+compression_47,2373609612308707-money,MONEY1,HONEST,True,False
+compression_47,24474871303354728-money,MONEY1,IN,True,False
+compression_47,30471262925487697-money,MONEY1,MONEY1,True,True
+compression_47,47706798454964705-money,MONEY1,MONEY1,True,True
+compression_47,48123866111508606-money,MONEY1,LIKE,True,False
+compression_47,5497746471053726-money,MONEY1,MONEY1,True,True
+compression_47,8010307506102743-money,MONEY1,FROM,True,False
+compression_47,8459571459137494-money,MONEY1,MONEY1,True,True
+compression_47,8824792397081636-money,MONEY1,MONEY1,True,True
+compression_47,018835854358505655-money 2,MONEY2,MONEY2,True,True
+compression_47,029712965052663964-money 2,MONEY2,SLEEP,True,False
+compression_47,20364848936726365-money 2,MONEY2,SLEEP,True,False
+compression_47,21267206323016485-money 2,MONEY2,SLEEP,True,False
+compression_47,2555084103839649-money 2,MONEY2,YES,True,False
+compression_47,442426642403589-money 2,MONEY2,MILK2,True,False
+compression_47,5010256625497389-money 2,MONEY2,BED2,True,False
+compression_47,5017698883320447-money 2,MONEY2,MONEY1,True,False
+compression_47,8461864474082759-money 2,MONEY2,MONEY2,True,True
+compression_47,8762598780854707-money 2,MONEY2,BORED2,True,False
+compression_47,9270006580695103-money 2,MONEY2,MONEY2,True,True
+compression_47,9694361872774049-money 2,MONEY2,YES,True,False
+compression_47,9910338773456979-money 2,MONEY2,MONEY2,True,True
+compression_47,056051276819172546-mother,MOTHER,MONEY1,True,False
+compression_47,08810573270861677-mother,MOTHER,AMAZING,True,False
+compression_47,14661507159729847-mother,MOTHER,MOTHER,True,True
+compression_47,2815788565679065-mother,MOTHER,FEW,True,False
+compression_47,4194600384314444-mother,MOTHER,MOTHER,True,True
+compression_47,513364294341683-mother,MOTHER,SLEEP,True,False
+compression_47,5512725423274552-mother,MOTHER,MOTHER,True,True
+compression_47,6448721666124038-mother,MOTHER,LOCK1,True,False
+compression_47,733944694272519-mother,MOTHER,MOTHER,True,True
+compression_47,7756454968574309-mother,MOTHER,HELLO,True,False
+compression_47,834993915476457-mother,MOTHER,BED1,True,False
+compression_47,839986126568294-mother,MOTHER,PRETTY,True,False
+compression_47,9402319659205312-mother,MOTHER,FEW,True,False
+compression_47,961721877875569-mother,MOTHER,WATER,True,False
+compression_47,9976001720896484-mother,MOTHER,MOTHER,True,True
+compression_47,010132905782320956-pretty,PRETTY,WATER,True,False
+compression_47,018118859440344526-pretty,PRETTY,SLEEP,True,False
+compression_47,026292968098281966-pretty,PRETTY,SLEEP,True,False
+compression_47,13525331022211162-pretty,PRETTY,CELLPHONE,True,False
+compression_47,14993020083386077-pretty,PRETTY,PRETTY,True,True
+compression_47,2156452083383824-pretty,PRETTY,SLEEP,True,False
+compression_47,5036626107958495-pretty,PRETTY,TRANSFER,True,False
+compression_47,5225846544457893-pretty,PRETTY,ME,True,False
+compression_47,5646913105524691-pretty,PRETTY,SLEEP,True,False
+compression_47,7153451705206948-pretty,PRETTY,SLEEP,True,False
+compression_47,7596224532900506-pretty,PRETTY,MONEY1,True,False
+compression_47,9664433447701657-pretty,PRETTY,MONEY1,True,False
+compression_47,020168362734916512-proximalization,PROXIMALIZATION,PROXIMALIZATION,True,True
+compression_47,027446246836136057-proximalization,PROXIMALIZATION,HELLO,True,False
+compression_47,05754736898799684-proximalization,PROXIMALIZATION,LOCK1,True,False
+compression_47,14883062294095195-proximalization,PROXIMALIZATION,PROXIMALIZATION,True,True
+compression_47,2728778520052795-proximalization,PROXIMALIZATION,PROXIMALIZATION,True,True
+compression_47,40686349710767433-proximalization,PROXIMALIZATION,PROXIMALIZATION,True,True
+compression_47,4882992036200968-proximalization,PROXIMALIZATION,BED2,True,False
+compression_47,7541798500875414-proximalization,PROXIMALIZATION,FEW,True,False
+compression_47,7978966409741841-proximalization,PROXIMALIZATION,LOCK2,True,False
+compression_47,8978587553547352-proximalization,PROXIMALIZATION,PROXIMALIZATION,True,True
+compression_47,9722921998418745-proximalization,PROXIMALIZATION,EFFECT,True,False
+compression_47,01622503354860405-puzzled,PUZZLED,SLEEP,True,False
+compression_47,1047974272199772-puzzled,PUZZLED,HELLO,True,False
+compression_47,13405881824185117-puzzled,PUZZLED,FROM,True,False
+compression_47,20750854556741483-puzzled,PUZZLED,IN,True,False
+compression_47,2706946530760075-puzzled,PUZZLED,PUZZLED,True,True
+compression_47,3293040329251744-puzzled,PUZZLED,PUZZLED,True,True
+compression_47,35449653931136615-puzzled,PUZZLED,THINK,True,False
+compression_47,4119573667019625-puzzled,PUZZLED,YES,True,False
+compression_47,4250569199107541-puzzled,PUZZLED,PUZZLED,True,True
+compression_47,49036680227076035-puzzled,PUZZLED,FIREMAN1,True,False
+compression_47,8434813746072627-puzzled,PUZZLED,PUZZLED,True,True
+compression_47,929892595638057-puzzled,PUZZLED,THINK,True,False
+compression_47,06836612476374282-read,READ,MILK1,True,False
+compression_47,10439418782525745-read,READ,SLEEP,True,False
+compression_47,11695712459013086-read,READ,AMAZING,True,False
+compression_47,3363898293845027-read,READ,AMAZING,True,False
+compression_47,3372554058959365-read,READ,MILK2,True,False
+compression_47,44835657742775226-read,READ,READ,True,True
+compression_47,6024023486827315-read,READ,FEW,True,False
+compression_47,6264899046227357-read,READ,BED2,True,False
+compression_47,7179257483743249-read,READ,READ,True,True
+compression_47,8679847374335452-read,READ,READ,True,True
+compression_47,8703954060284524-read,READ,MILK1,True,False
+compression_47,920002573608864-read,READ,MONEY1,True,False
+compression_47,9985068116144047-read,READ,READ,True,True
+compression_47,00792407895198255-sleep,SLEEP,WATER,True,False
+compression_47,08177526594355822-sleep,SLEEP,SLEEP,True,True
+compression_47,2139029309275231-sleep,SLEEP,SLEEP,True,True
+compression_47,2281067908916985-sleep,SLEEP,GROW,True,False
+compression_47,4723150678110435-sleep,SLEEP,SLEEP,True,True
+compression_47,4923077555439661-sleep,SLEEP,SLEEP,True,True
+compression_47,6537841190153333-sleep,SLEEP,,False,False
+compression_47,7096733878911947-sleep,SLEEP,MILK1,True,False
+compression_47,8198688477414202-sleep,SLEEP,MONEY2,True,False
+compression_47,8841729385815713-sleep,SLEEP,PUZZLED,True,False
+compression_47,8909948723540735-sleep,SLEEP,,False,False
+compression_47,983844511939516-sleep,SLEEP,SLEEP,True,True
+compression_47,03511376661595733-state,STATE,BORED2,True,False
+compression_47,1040803918886768-state,STATE,LOCK1,True,False
+compression_47,17524794178210668-state,STATE,STATE,True,True
+compression_47,18271197123208793-state,STATE,AMAZING,True,False
+compression_47,3788833575126329-state,STATE,STATE,True,True
+compression_47,4694461474234821-state,STATE,BED2,True,False
+compression_47,5794003489597817-state,STATE,BED2,True,False
+compression_47,697826811512068-state,STATE,LOCK3,True,False
+compression_47,7303575716454376-state,STATE,LOCK1,True,False
+compression_47,7564204869324316-state,STATE,STATE,True,True
+compression_47,874537940433896-state,STATE,STATE,True,True
+compression_47,04929006384894241-suspect,SUSPECT,THINK,True,False
+compression_47,0802732750527857-suspect,SUSPECT,BOSS,True,False
+compression_47,1106625176205549-suspect,SUSPECT,,False,False
+compression_47,24352579944100605-suspect,SUSPECT,SUSPECT,True,True
+compression_47,270548050578717-suspect,SUSPECT,THROW2,True,False
+compression_47,27639576523965825-suspect,SUSPECT,THINK,True,False
+compression_47,3088780257974417-suspect,SUSPECT,,False,False
+compression_47,38371098487769073-suspect,SUSPECT,SUSPECT,True,True
+compression_47,3971637067514109-suspect,SUSPECT,THINK,True,False
+compression_47,4415722041019188-suspect,SUSPECT,BORED1,True,False
+compression_47,5087907176577109-suspect,SUSPECT,THINK,True,False
+compression_47,5388611099362861-suspect,SUSPECT,THINK,True,False
+compression_47,5952691413724642-suspect,SUSPECT,HELLO,True,False
+compression_47,9206328656393465-suspect,SUSPECT,HELLO,True,False
+compression_47,35777208522732096-take,TAKE,TAKE,True,True
+compression_47,3863873468220538-take,TAKE,WATER,True,False
+compression_47,4194556507610132-take,TAKE,TAKE,True,True
+compression_47,4733713256209504-take,TAKE,SUSPECT,True,False
+compression_47,5432804607364146-take,TAKE,BORED2,True,False
+compression_47,5617280048659572-take,TAKE,TAKE,True,True
+compression_47,6131249808179218-take,TAKE,STATE,True,False
+compression_47,6908254835180958-take,TAKE,LOCK1,True,False
+compression_47,7990752827994236-take,TAKE,THROW2,True,False
+compression_47,9119549170580481-take,TAKE,TAKE,True,True
+compression_47,938121928998171-take,TAKE,FEW,True,False
+compression_47,06170286063004182-think,THINK,CELLPHONE,True,False
+compression_47,08518084784288305-think,THINK,THINK,True,True
+compression_47,4478704526203494-think,THINK,THINK,True,True
+compression_47,5556596744977407-think,THINK,THINK,True,True
+compression_47,5965960580596394-think,THINK,SUSPECT,True,False
+compression_47,7763349468767458-think,THINK,THINK,True,True
+compression_47,7815332110154865-think,THINK,THINK,True,True
+compression_47,8178850636707293-think,THINK,SUSPECT,True,False
+compression_47,8410803588889355-think,THINK,BORED2,True,False
+compression_47,8569232579936605-think,THINK,BORED2,True,False
+compression_47,9182418417855749-think,THINK,THINK,True,True
+compression_47,9516214129149208-think,THINK,BORED2,True,False
+compression_47,005696856133584172-throw,THROW1,CELLPHONE,True,False
+compression_47,2106879577968408-throw,THROW1,FEW,True,False
+compression_47,27452022146018185-throw,THROW1,BORED2,True,False
+compression_47,2961907544324851-throw,THROW1,THROW2,True,False
+compression_47,42349382103692634-throw,THROW1,YES,True,False
+compression_47,4747205014628586-throw,THROW1,GROW,True,False
+compression_47,5411137791196174-throw,THROW1,FROM,True,False
+compression_47,5413192985560937-throw,THROW1,THROW1,True,True
+compression_47,5560196321217388-throw,THROW1,SLEEP,True,False
+compression_47,576265465599193-throw,THROW1,BOSS,True,False
+compression_47,6948437877780458-throw,THROW1,LIKE,True,False
+compression_47,7464426614248485-throw,THROW1,PROXIMALIZATION,True,False
+compression_47,9549461643109531-throw,THROW1,BOSS,True,False
+compression_47,24115745665442145-throw 2,THROW2,THROW2,True,True
+compression_47,25235156632490874-throw 2,THROW2,THROW2,True,True
+compression_47,39179514340711363-throw 2,THROW2,THROW2,True,True
+compression_47,43082027969479775-throw 2,THROW2,THROW2,True,True
+compression_47,5158933850074598-throw 2,THROW2,THROW2,True,True
+compression_47,5469295803118714-throw 2,THROW2,SLEEP,True,False
+compression_47,5864467346018862-throw 2,THROW2,THROW2,True,True
+compression_47,6969101015451555-throw 2,THROW2,THROW2,True,True
+compression_47,7285535544749062-throw 2,THROW2,IN,True,False
+compression_47,7869215093173849-throw 2,THROW2,BORED2,True,False
+compression_47,8559216951209667-throw 2,THROW2,HELLO,True,False
+compression_47,8848193364363519-throw 2,THROW2,FEW,True,False
+compression_47,9084814148516305-throw 2,THROW2,MILK1,True,False
+compression_47,10952554539506631-tongue,TONGUE,SLEEP,True,False
+compression_47,16538366877078858-tongue,TONGUE,TONGUE,True,True
+compression_47,18793572427530347-tongue,TONGUE,SLEEP,True,False
+compression_47,3180818311436544-tongue,TONGUE,TONGUE,True,True
+compression_47,43750843655956917-tongue,TONGUE,TONGUE,True,True
+compression_47,44185907261489477-tongue,TONGUE,TONGUE,True,True
+compression_47,5322853783203081-tongue,TONGUE,STATE,True,False
+compression_47,66732158236899-tongue,TONGUE,FUNNY,True,False
+compression_47,8437488963585511-tongue,TONGUE,SLEEP,True,False
+compression_47,9066607607927726-tongue,TONGUE,TONGUE,True,True
+compression_47,9388164161732007-tongue,TONGUE,BED2,True,False
+compression_47,14783178666202978-transfer,TRANSFER,BED2,True,False
+compression_47,20980902919938638-transfer,TRANSFER,FEW,True,False
+compression_47,31680385666705835-transfer,TRANSFER,BORED2,True,False
+compression_47,36673377111332806-transfer,TRANSFER,THROW2,True,False
+compression_47,45548435897858-transfer,TRANSFER,TRANSFER,True,True
+compression_47,4970823966591311-transfer,TRANSFER,BORED2,True,False
+compression_47,5506556109200023-transfer,TRANSFER,FEW,True,False
+compression_47,5906631725173419-transfer,TRANSFER,TRANSFER,True,True
+compression_47,6306864386345432-transfer,TRANSFER,THROW2,True,False
+compression_47,707774891921211-transfer,TRANSFER,STATE,True,False
+compression_47,8944236373969525-transfer,TRANSFER,TRANSFER,True,True
+compression_47,9496414283485668-transfer,TRANSFER,TRANSFER,True,True
+compression_47,9836563509263547-transfer,TRANSFER,STATE,True,False
+compression_47,0032949557328998402-water,WATER,WATER,True,True
+compression_47,25669396550888335-water,WATER,MONEY1,True,False
+compression_47,28568822555970064-water,WATER,FEW,True,False
+compression_47,41194332281860335-water,WATER,WATER,True,True
+compression_47,4408911106822304-water,WATER,WATER,True,True
+compression_47,5521352697044284-water,WATER,WATER,True,True
+compression_47,6252432727581858-water,WATER,WATER,True,True
+compression_47,6604106363350253-water,WATER,WATER,True,True
+compression_47,7006268761752481-water,WATER,WATER,True,True
+compression_47,7705639151800205-water,WATER,WATER,True,True
+compression_47,8633906244621417-water,WATER,WATER,True,True
+compression_47,9541613491243199-water,WATER,SLEEP,True,False
+compression_47,029563612799205163-yes,YES,BOSS,True,False
+compression_47,05574938180658928-yes,YES,WATER,True,False
+compression_47,09905526235759088-yes,YES,,False,False
+compression_47,41279108584600577-yes,YES,THROW2,True,False
+compression_47,5327840336837257-yes,YES,YES,True,True
+compression_47,541403296602635-yes,YES,YES,True,True
+compression_47,7199652013477922-yes,YES,YES,True,True
+compression_47,7442618628569746-yes,YES,YES,True,True
+compression_47,9605571410103191-yes,YES,YES,True,True
+compression_47,9782863224987515-yes,YES,BED2,True,False
+compression_49,007936758801010857-amazing,AMAZING,CELLPHONE,True,False
+compression_49,028767628097788878-amazing,AMAZING,FIREMAN1,True,False
+compression_49,23954470722547194-amazing,AMAZING,BED2,True,False
+compression_49,4176254225382341-amazing,AMAZING,BORED2,True,False
+compression_49,43375070344921074-amazing,AMAZING,PRETTY,True,False
+compression_49,6392035772297566-amazing,AMAZING,THINK,True,False
+compression_49,7384953838614148-amazing,AMAZING,BORED1,True,False
+compression_49,851486103891147-amazing,AMAZING,,False,False
+compression_49,9181228758488049-amazing,AMAZING,BORED2,True,False
+compression_49,9361496168890913-amazing,AMAZING,FUNNY,True,False
+compression_49,961710867146208-amazing,AMAZING,,False,False
+compression_49,010505572845943778-bed,BED1,BED2,True,False
+compression_49,2408420538926983-bed,BED1,BED1,True,True
+compression_49,364470520343124-bed,BED1,,False,False
+compression_49,38078046724800196-bed,BED1,PRETTY,True,False
+compression_49,39343633777497744-bed,BED1,STATE,True,False
+compression_49,5210609441885852-bed,BED1,BED1,True,True
+compression_49,586395817126711-bed,BED1,BED1,True,True
+compression_49,6529066037089684-bed,BED1,HELLO,True,False
+compression_49,7041456864385043-bed,BED1,SLEEP,True,False
+compression_49,7504571212627438-bed,BED1,BED2,True,False
+compression_49,8157297751263874-bed,BED1,STATE,True,False
+compression_49,833013532810184-bed,BED1,BED1,True,True
+compression_49,9527007531687322-bed,BED1,CELLPHONE,True,False
+compression_49,2767301605274206-bed 2,BED2,BED2,True,True
+compression_49,27766510578240666-bed 2,BED2,MONEY1,True,False
+compression_49,39391120246843614-bed 2,BED2,BED2,True,True
+compression_49,5350432124376727-bed 2,BED2,BED1,True,False
+compression_49,5803380844903856-bed 2,BED2,BED2,True,True
+compression_49,5860298500998569-bed 2,BED2,BED2,True,True
+compression_49,7189489923194294-bed 2,BED2,BED2,True,True
+compression_49,7325110500516043-bed 2,BED2,BED2,True,True
+compression_49,7523828240380874-bed 2,BED2,BED2,True,True
+compression_49,830537237619974-bed 2,BED2,BED2,True,True
+compression_49,860063381086841-bed 2,BED2,CELLPHONE,True,False
+compression_49,9351465869786617-bed 2,BED2,BED2,True,True
+compression_49,3311081072929116-bored,BORED1,SLEEP,True,False
+compression_49,4228766876363488-bored,BORED1,BORED1,True,True
+compression_49,5727887174123181-bored,BORED1,AMAZING,True,False
+compression_49,6873760036004362-bored,BORED1,,False,False
+compression_49,7269616422413365-bored,BORED1,FROM,True,False
+compression_49,736388482033409-bored,BORED1,TAKE,True,False
+compression_49,7400333807571178-bored,BORED1,BORED1,True,True
+compression_49,780246156739028-bored,BORED1,STATE,True,False
+compression_49,7854135546075423-bored,BORED1,YES,True,False
+compression_49,8033433711387299-bored,BORED1,BORED2,True,False
+compression_49,814674206657146-bored,BORED1,YES,True,False
+compression_49,9319940949549748-bored,BORED1,PROXIMALIZATION,True,False
+compression_49,02237665483223239-bored 2,BORED2,HELLO,True,False
+compression_49,231775767417008-bored 2,BORED2,CELLPHONE,True,False
+compression_49,38922228435710293-bored 2,BORED2,BORED2,True,True
+compression_49,4314489740445937-bored 2,BORED2,FIREMAN2,True,False
+compression_49,4921345133226718-bored 2,BORED2,BORED2,True,True
+compression_49,5463571548087289-bored 2,BORED2,BORED2,True,True
+compression_49,5846810451440805-bored 2,BORED2,BORED2,True,True
+compression_49,6498346474587133-bored 2,BORED2,GOOD,True,False
+compression_49,7135165350901245-bored 2,BORED2,BORED2,True,True
+compression_49,9385056150640088-bored 2,BORED2,BORED2,True,True
+compression_49,9687876661540529-bored 2,BORED2,BORED2,True,True
+compression_49,05700961958389228-boss,BOSS,HELLO,True,False
+compression_49,12615641082168816-boss,BOSS,BOSS,True,True
+compression_49,27415951606415767-boss,BOSS,BOSS,True,True
+compression_49,3075859870885165-boss,BOSS,HELLO,True,False
+compression_49,4202940494303924-boss,BOSS,BOSS,True,True
+compression_49,6227751400757471-boss,BOSS,FEW,True,False
+compression_49,6943977137024688-boss,BOSS,THROW2,True,False
+compression_49,7713345169788448-boss,BOSS,,False,False
+compression_49,8421186263442344-boss,BOSS,BOSS,True,True
+compression_49,8762740499189581-boss,BOSS,MILK1,True,False
+compression_49,8869132986492376-boss,BOSS,THROW2,True,False
+compression_49,8878915940214986-boss,BOSS,CELLPHONE,True,False
+compression_49,006127389015977647-cellphone,CELLPHONE,BED2,True,False
+compression_49,07116050113515926-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_49,1038454554769126-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_49,22431819253327867-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_49,2822907509999888-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_49,6432542568758886-cellphone,CELLPHONE,THROW1,True,False
+compression_49,6822817271746731-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_49,6867723264068031-cellphone,CELLPHONE,HELLO,True,False
+compression_49,7894086948387891-cellphone,CELLPHONE,BORED2,True,False
+compression_49,8800624959631007-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_49,8843605707149429-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_49,9108827774907267-cellphone,CELLPHONE,CELLPHONE,True,True
+compression_49,046540984455033296-complain,COMPLAIN,FEW,True,False
+compression_49,07284946748821253-complain,COMPLAIN,MONEY1,True,False
+compression_49,11815972900222538-complain,COMPLAIN,ME,True,False
+compression_49,27402223869138886-complain,COMPLAIN,COMPLAIN,True,True
+compression_49,28648977039986634-complain,COMPLAIN,,False,False
+compression_49,30740749175062376-complain,COMPLAIN,COMPLAIN,True,True
+compression_49,3735852275079681-complain,COMPLAIN,COMPLAIN,True,True
+compression_49,478155971211921-complain,COMPLAIN,COMPLAIN,True,True
+compression_49,5271706305567723-complain,COMPLAIN,LIKE,True,False
+compression_49,6043440954224657-complain,COMPLAIN,SLEEP,True,False
+compression_49,6094287713997724-complain,COMPLAIN,COMPLAIN,True,True
+compression_49,7621589722406403-complain,COMPLAIN,ME,True,False
+compression_49,83281939013372-complain,COMPLAIN,COMPLAIN,True,True
+compression_49,04246760132732286-effect,EFFECT,EFFECT,True,True
+compression_49,17112487789600683-effect,EFFECT,LOCK3,True,False
+compression_49,19587937806764666-effect,EFFECT,GROW,True,False
+compression_49,23618261645852834-effect,EFFECT,BORED1,True,False
+compression_49,36051757587163547-effect,EFFECT,SLEEP,True,False
+compression_49,4782219591267236-effect,EFFECT,HONEST,True,False
+compression_49,5302301241356766-effect,EFFECT,IN,True,False
+compression_49,5602658560824378-effect,EFFECT,BED2,True,False
+compression_49,6792434617023917-effect,EFFECT,MILK2,True,False
+compression_49,7746322924061295-effect,EFFECT,IN,True,False
+compression_49,85041718521198-effect,EFFECT,FROM,True,False
+compression_49,9000364498274309-effect,EFFECT,EFFECT,True,True
+compression_49,04811473584388826-few,FEW,AMAZING,True,False
+compression_49,3676004160452242-few,FEW,CELLPHONE,True,False
+compression_49,49089897134054294-few,FEW,,False,False
+compression_49,5240521827757312-few,FEW,,False,False
+compression_49,5843382799934238-few,FEW,GROW,True,False
+compression_49,6469023733592276-few,FEW,THINK,True,False
+compression_49,7365666114534664-few,FEW,PUZZLED,True,False
+compression_49,7581636047431053-few,FEW,FEW,True,True
+compression_49,771838502318478-few,FEW,FEW,True,True
+compression_49,8678843065070294-few,FEW,MONEY2,True,False
+compression_49,8967787698887613-few,FEW,WATER,True,False
+compression_49,9202748967859651-few,FEW,LOCK2,True,False
+compression_49,9243821576552336-few,FEW,THROW2,True,False
+compression_49,09041344178283772-fireman,FIREMAN1,BORED2,True,False
+compression_49,1233533829512996-fireman,FIREMAN1,,False,False
+compression_49,2294892331442393-fireman,FIREMAN1,THROW1,True,False
+compression_49,2646697113787462-fireman,FIREMAN1,AMAZING,True,False
+compression_49,2845456376015394-fireman,FIREMAN1,HELLO,True,False
+compression_49,31366579240400694-fireman,FIREMAN1,CELLPHONE,True,False
+compression_49,36642644361014165-fireman,FIREMAN1,SLEEP,True,False
+compression_49,3743536183616982-fireman,FIREMAN1,,False,False
+compression_49,3766939939521712-fireman,FIREMAN1,FIREMAN1,True,True
+compression_49,5465231028341722-fireman,FIREMAN1,,False,False
+compression_49,6255395385548708-fireman,FIREMAN1,,False,False
+compression_49,6426319533763849-fireman,FIREMAN1,THINK,True,False
+compression_49,7699064060950205-fireman,FIREMAN1,HELLO,True,False
+compression_49,07038379399661299-fireman 2,FIREMAN2,HELLO,True,False
+compression_49,17297550021811814-fireman 2,FIREMAN2,MILK1,True,False
+compression_49,44509074722331055-fireman 2,FIREMAN2,FIREMAN1,True,False
+compression_49,5016054921983975-fireman 2,FIREMAN2,,False,False
+compression_49,5592210775195268-fireman 2,FIREMAN2,,False,False
+compression_49,562399553383828-fireman 2,FIREMAN2,THINK,True,False
+compression_49,5830929102831006-fireman 2,FIREMAN2,FIREMAN2,True,True
+compression_49,6438858360369129-fireman 2,FIREMAN2,FIREMAN1,True,False
+compression_49,8971710471947116-fireman 2,FIREMAN2,FIREMAN2,True,True
+compression_49,9231991494197995-fireman 2,FIREMAN2,HELLO,True,False
+compression_49,9379007355792142-fireman 2,FIREMAN2,FIREMAN2,True,True
+compression_49,9424915356269774-fireman 2,FIREMAN2,FIREMAN1,True,False
+compression_49,9442420023455231-fireman 2,FIREMAN2,FROM,True,False
+compression_49,05213941696644975-from,FROM,FROM,True,True
+compression_49,22962898136957977-from,FROM,FROM,True,True
+compression_49,3981905732322184-from,FROM,LOCK3,True,False
+compression_49,5178112383566407-from,FROM,READ,True,False
+compression_49,5968956337805873-from,FROM,FROM,True,True
+compression_49,6554499134521157-from,FROM,FROM,True,True
+compression_49,7916495735966247-from,FROM,MONEY1,True,False
+compression_49,7982624362084811-from,FROM,LOCK1,True,False
+compression_49,8404819259670608-from,FROM,FROM,True,True
+compression_49,8590674171860304-from,FROM,,False,False
+compression_49,9105172955066261-from,FROM,FROM,True,True
+compression_49,9282858815950668-from,FROM,FROM,True,True
+compression_49,16960262089159572-funny,FUNNY,,False,False
+compression_49,3236169782056022-funny,FUNNY,FUNNY,True,True
+compression_49,3388256543046215-funny,FUNNY,CELLPHONE,True,False
+compression_49,40898801268451423-funny,FUNNY,TONGUE,True,False
+compression_49,5008197933506486-funny,FUNNY,SUSPECT,True,False
+compression_49,5062514169396015-funny,FUNNY,TONGUE,True,False
+compression_49,6076851156134202-funny,FUNNY,SLEEP,True,False
+compression_49,665679691255517-funny,FUNNY,MILK1,True,False
+compression_49,6785003963191703-funny,FUNNY,FUNNY,True,True
+compression_49,698074572125073-funny,FUNNY,MONEY1,True,False
+compression_49,7974891092059726-funny,FUNNY,CELLPHONE,True,False
+compression_49,9098984638767753-funny,FUNNY,HONEST,True,False
+compression_49,008087702450223277-good,GOOD,GOOD,True,True
+compression_49,04311614622944249-good,GOOD,GOOD,True,True
+compression_49,1636907769941489-good,GOOD,LOCK2,True,False
+compression_49,22413626372355933-good,GOOD,READ,True,False
+compression_49,5817237493367622-good,GOOD,COMPLAIN,True,False
+compression_49,6449139793505076-good,GOOD,GOOD,True,True
+compression_49,6813680247909-good,GOOD,MONEY1,True,False
+compression_49,6983847344301657-good,GOOD,SLEEP,True,False
+compression_49,7699430066397663-good,GOOD,SLEEP,True,False
+compression_49,9338005039430839-good,GOOD,TAKE,True,False
+compression_49,9687874710872124-good,GOOD,MONEY2,True,False
+compression_49,971622461215417-good,GOOD,CELLPHONE,True,False
+compression_49,10300467146849801-grow,GROW,GROW,True,True
+compression_49,19894911431161888-grow,GROW,SUSPECT,True,False
+compression_49,23693065417975245-grow,GROW,MONEY1,True,False
+compression_49,2704691114024016-grow,GROW,FIREMAN1,True,False
+compression_49,36780783389399074-grow,GROW,LIKE,True,False
+compression_49,42782040658509835-grow,GROW,GROW,True,True
+compression_49,43206846757943707-grow,GROW,LIKE,True,False
+compression_49,4478546155350185-grow,GROW,,False,False
+compression_49,45599095529254696-grow,GROW,GROW,True,True
+compression_49,5941349283407933-grow,GROW,GROW,True,True
+compression_49,8693330848301724-grow,GROW,,False,False
+compression_49,8938106061888118-grow,GROW,GROW,True,True
+compression_49,9221437579945158-grow,GROW,MONEY1,True,False
+compression_49,16501735528077632-hello,HELLO,THROW2,True,False
+compression_49,1789715889624135-hello,HELLO,,False,False
+compression_49,3283413810240037-hello,HELLO,FIREMAN2,True,False
+compression_49,5018242902938022-hello,HELLO,HELLO,True,True
+compression_49,5339916560192981-hello,HELLO,,False,False
+compression_49,5911924789322505-hello,HELLO,THINK,True,False
+compression_49,7027473793210652-hello,HELLO,HELLO,True,True
+compression_49,7076961883712545-hello,HELLO,MILK1,True,False
+compression_49,7472491282176557-hello,HELLO,HELLO,True,True
+compression_49,7648996670040624-hello,HELLO,HELLO,True,True
+compression_49,8364377695946923-hello,HELLO,HELLO,True,True
+compression_49,9042145214602195-hello,HELLO,,False,False
+compression_49,9203138462369036-hello,HELLO,CELLPHONE,True,False
+compression_49,9441415075906014-hello,HELLO,BORED2,True,False
+compression_49,021273201795612096-honest,HONEST,MONEY1,True,False
+compression_49,05966294226109237-honest,HONEST,COMPLAIN,True,False
+compression_49,07124756949280875-honest,HONEST,MONEY1,True,False
+compression_49,11775239102850565-honest,HONEST,MONEY1,True,False
+compression_49,24622145055242983-honest,HONEST,HONEST,True,True
+compression_49,3043237694179217-honest,HONEST,HONEST,True,True
+compression_49,31100317832351365-honest,HONEST,HONEST,True,True
+compression_49,336316703924449-honest,HONEST,SLEEP,True,False
+compression_49,6755699533521777-honest,HONEST,IN,True,False
+compression_49,744556653605045-honest,HONEST,,False,False
+compression_49,8123638080996338-honest,HONEST,HONEST,True,True
+compression_49,9427860399005261-honest,HONEST,HONEST,True,True
+compression_49,07918650930286386-in,IN,LOCK3,True,False
+compression_49,24023101240023603-in,IN,,False,False
+compression_49,2995032434827616-in,IN,IN,True,True
+compression_49,3257385521054097-in,IN,THINK,True,False
+compression_49,4077326811340336-in,IN,FROM,True,False
+compression_49,4395266319587732-in,IN,,False,False
+compression_49,6487692101118172-in,IN,COMPLAIN,True,False
+compression_49,775587550020437-in,IN,IN,True,True
+compression_49,8738676983634444-in,IN,MILK2,True,False
+compression_49,9562392038387719-in,IN,IN,True,True
+compression_49,9804579791560171-in,IN,ME,True,False
+compression_49,06793339114876251-like,LIKE,LIKE,True,True
+compression_49,07790071532440357-like,LIKE,TRANSFER,True,False
+compression_49,14992936899376108-like,LIKE,,False,False
+compression_49,5534005644089397-like,LIKE,GOOD,True,False
+compression_49,5814218831348728-like,LIKE,ME,True,False
+compression_49,618705132779968-like,LIKE,HELLO,True,False
+compression_49,7341162668077774-like,LIKE,ME,True,False
+compression_49,754822541664977-like,LIKE,ME,True,False
+compression_49,8311673208101575-like,LIKE,,False,False
+compression_49,8940965995167087-like,LIKE,SLEEP,True,False
+compression_49,9359906689689883-like,LIKE,,False,False
+compression_49,9890231765881607-like,LIKE,COMPLAIN,True,False
+compression_49,01737573342017562-lock,LOCK1,MONEY1,True,False
+compression_49,2505723348580138-lock,LOCK1,BORED2,True,False
+compression_49,3236578861048194-lock,LOCK1,READ,True,False
+compression_49,32441911620852726-lock,LOCK1,LOCK1,True,True
+compression_49,4153714591008735-lock,LOCK1,MONEY1,True,False
+compression_49,6031397118143422-lock,LOCK1,LOCK1,True,True
+compression_49,6308074528622889-lock,LOCK1,,False,False
+compression_49,7280683399053265-lock,LOCK1,LOCK1,True,True
+compression_49,7823986821268818-lock,LOCK1,LOCK1,True,True
+compression_49,8008652725129142-lock,LOCK1,FROM,True,False
+compression_49,8461654509651795-lock,LOCK1,,False,False
+compression_49,9048307249380734-lock,LOCK1,LOCK1,True,True
+compression_49,9775762322894266-lock,LOCK1,LOCK1,True,True
+compression_49,9829235261455356-lock,LOCK1,MONEY1,True,False
+compression_49,04221143689849938-lock 2,LOCK2,MONEY1,True,False
+compression_49,1037401808949161-lock 2,LOCK2,GROW,True,False
+compression_49,2036937846086384-lock 2,LOCK2,LOCK2,True,True
+compression_49,35587187968082534-lock 2,LOCK2,IN,True,False
+compression_49,48125531932483545-lock 2,LOCK2,TONGUE,True,False
+compression_49,6385156834644499-lock 2,LOCK2,LIKE,True,False
+compression_49,6628308182846039-lock 2,LOCK2,LOCK2,True,True
+compression_49,9955860901851175-lock 2,LOCK2,IN,True,False
+compression_49,10381427482643102-lock 3,LOCK3,,False,False
+compression_49,28384461946019557-lock 3,LOCK3,MONEY1,True,False
+compression_49,34070657821265127-lock 3,LOCK3,LOCK3,True,True
+compression_49,3965163310928186-lock 3,LOCK3,,False,False
+compression_49,46990916993526644-lock 3,LOCK3,THINK,True,False
+compression_49,5268592516859316-lock 3,LOCK3,FROM,True,False
+compression_49,5485132064587208-lock 3,LOCK3,FROM,True,False
+compression_49,6182035055663968-lock 3,LOCK3,BORED2,True,False
+compression_49,7998942703054484-lock 3,LOCK3,LOCK3,True,True
+compression_49,8572101505941552-lock 3,LOCK3,FROM,True,False
+compression_49,8847763791008041-lock 3,LOCK3,LOCK3,True,True
+compression_49,94683783681536-lock 3,LOCK3,LOCK3,True,True
+compression_49,059398641585320267-me,ME,ME,True,True
+compression_49,08622704664772152-me,ME,FROM,True,False
+compression_49,11091344459201657-me,ME,ME,True,True
+compression_49,1506254664622797-me,ME,READ,True,False
+compression_49,16214681742267878-me,ME,LIKE,True,False
+compression_49,31080382328753453-me,ME,ME,True,True
+compression_49,4318620777117368-me,ME,,False,False
+compression_49,5289028229164205-me,ME,LIKE,True,False
+compression_49,5400816124395869-me,ME,WATER,True,False
+compression_49,5834482146577376-me,ME,LOCK3,True,False
+compression_49,5968816675394137-me,ME,LOCK3,True,False
+compression_49,8941049731507169-me,ME,,False,False
+compression_49,9101168111350384-me,ME,COMPLAIN,True,False
+compression_49,05508431578415407-milk,MILK1,YES,True,False
+compression_49,05896891084959677-milk,MILK1,THROW2,True,False
+compression_49,07605700088382661-milk,MILK1,LOCK1,True,False
+compression_49,13840564937608724-milk,MILK1,MONEY2,True,False
+compression_49,4180054400928148-milk,MILK1,BORED2,True,False
+compression_49,44681204092560045-milk,MILK1,,False,False
+compression_49,6186153504167131-milk,MILK1,,False,False
+compression_49,6843278718682517-milk,MILK1,MONEY2,True,False
+compression_49,7973737888203138-milk,MILK1,MILK1,True,True
+compression_49,8347150757772597-milk,MILK1,BOSS,True,False
+compression_49,8836734405063897-milk,MILK1,MILK1,True,True
+compression_49,10151980491901491-milk 2,MILK2,MILK2,True,True
+compression_49,20888016796878928-milk 2,MILK2,FROM,True,False
+compression_49,24305385036313631-milk 2,MILK2,MILK2,True,True
+compression_49,32037141981026096-milk 2,MILK2,FROM,True,False
+compression_49,3277962532056877-milk 2,MILK2,MILK2,True,True
+compression_49,400356235022832-milk 2,MILK2,MILK2,True,True
+compression_49,40693562690587415-milk 2,MILK2,MILK2,True,True
+compression_49,44428796347554167-milk 2,MILK2,,False,False
+compression_49,7285669729445197-milk 2,MILK2,MILK2,True,True
+compression_49,7718107633841029-milk 2,MILK2,MILK2,True,True
+compression_49,9247418128453402-milk 2,MILK2,CELLPHONE,True,False
+compression_49,989198570889404-milk 2,MILK2,MILK2,True,True
+compression_49,03804573314016535-money,MONEY1,MILK1,True,False
+compression_49,06874014137588702-money,MONEY1,MONEY1,True,True
+compression_49,1267097568238067-money,MONEY1,GOOD,True,False
+compression_49,2373609612308707-money,MONEY1,COMPLAIN,True,False
+compression_49,24474871303354728-money,MONEY1,MILK2,True,False
+compression_49,30471262925487697-money,MONEY1,MONEY1,True,True
+compression_49,47706798454964705-money,MONEY1,GOOD,True,False
+compression_49,48123866111508606-money,MONEY1,LIKE,True,False
+compression_49,5497746471053726-money,MONEY1,MONEY1,True,True
+compression_49,8010307506102743-money,MONEY1,FROM,True,False
+compression_49,8459571459137494-money,MONEY1,MONEY1,True,True
+compression_49,8824792397081636-money,MONEY1,THINK,True,False
+compression_49,018835854358505655-money 2,MONEY2,MONEY2,True,True
+compression_49,029712965052663964-money 2,MONEY2,PUZZLED,True,False
+compression_49,20364848936726365-money 2,MONEY2,MONEY1,True,False
+compression_49,21267206323016485-money 2,MONEY2,BORED2,True,False
+compression_49,2555084103839649-money 2,MONEY2,,False,False
+compression_49,442426642403589-money 2,MONEY2,MILK1,True,False
+compression_49,5010256625497389-money 2,MONEY2,MONEY2,True,True
+compression_49,5017698883320447-money 2,MONEY2,WATER,True,False
+compression_49,8461864474082759-money 2,MONEY2,MONEY2,True,True
+compression_49,8762598780854707-money 2,MONEY2,MONEY2,True,True
+compression_49,9270006580695103-money 2,MONEY2,MONEY2,True,True
+compression_49,9694361872774049-money 2,MONEY2,YES,True,False
+compression_49,9910338773456979-money 2,MONEY2,MONEY1,True,False
+compression_49,056051276819172546-mother,MOTHER,MONEY1,True,False
+compression_49,08810573270861677-mother,MOTHER,AMAZING,True,False
+compression_49,14661507159729847-mother,MOTHER,MOTHER,True,True
+compression_49,2815788565679065-mother,MOTHER,FEW,True,False
+compression_49,4194600384314444-mother,MOTHER,MOTHER,True,True
+compression_49,513364294341683-mother,MOTHER,WATER,True,False
+compression_49,5512725423274552-mother,MOTHER,MOTHER,True,True
+compression_49,6448721666124038-mother,MOTHER,MONEY1,True,False
+compression_49,733944694272519-mother,MOTHER,BED2,True,False
+compression_49,7756454968574309-mother,MOTHER,GOOD,True,False
+compression_49,834993915476457-mother,MOTHER,CELLPHONE,True,False
+compression_49,839986126568294-mother,MOTHER,FROM,True,False
+compression_49,9402319659205312-mother,MOTHER,,False,False
+compression_49,961721877875569-mother,MOTHER,GOOD,True,False
+compression_49,9976001720896484-mother,MOTHER,,False,False
+compression_49,010132905782320956-pretty,PRETTY,WATER,True,False
+compression_49,018118859440344526-pretty,PRETTY,SLEEP,True,False
+compression_49,026292968098281966-pretty,PRETTY,SLEEP,True,False
+compression_49,13525331022211162-pretty,PRETTY,CELLPHONE,True,False
+compression_49,14993020083386077-pretty,PRETTY,PRETTY,True,True
+compression_49,2156452083383824-pretty,PRETTY,FUNNY,True,False
+compression_49,5036626107958495-pretty,PRETTY,THINK,True,False
+compression_49,5225846544457893-pretty,PRETTY,COMPLAIN,True,False
+compression_49,5646913105524691-pretty,PRETTY,AMAZING,True,False
+compression_49,7153451705206948-pretty,PRETTY,SLEEP,True,False
+compression_49,7596224532900506-pretty,PRETTY,MONEY2,True,False
+compression_49,9664433447701657-pretty,PRETTY,AMAZING,True,False
+compression_49,020168362734916512-proximalization,PROXIMALIZATION,PROXIMALIZATION,True,True
+compression_49,027446246836136057-proximalization,PROXIMALIZATION,,False,False
+compression_49,05754736898799684-proximalization,PROXIMALIZATION,PROXIMALIZATION,True,True
+compression_49,14883062294095195-proximalization,PROXIMALIZATION,LOCK3,True,False
+compression_49,2728778520052795-proximalization,PROXIMALIZATION,PROXIMALIZATION,True,True
+compression_49,40686349710767433-proximalization,PROXIMALIZATION,EFFECT,True,False
+compression_49,4882992036200968-proximalization,PROXIMALIZATION,FEW,True,False
+compression_49,7541798500875414-proximalization,PROXIMALIZATION,TONGUE,True,False
+compression_49,7978966409741841-proximalization,PROXIMALIZATION,LOCK1,True,False
+compression_49,8978587553547352-proximalization,PROXIMALIZATION,MONEY1,True,False
+compression_49,9722921998418745-proximalization,PROXIMALIZATION,WATER,True,False
+compression_49,01622503354860405-puzzled,PUZZLED,BED2,True,False
+compression_49,1047974272199772-puzzled,PUZZLED,HELLO,True,False
+compression_49,13405881824185117-puzzled,PUZZLED,AMAZING,True,False
+compression_49,20750854556741483-puzzled,PUZZLED,SUSPECT,True,False
+compression_49,2706946530760075-puzzled,PUZZLED,PUZZLED,True,True
+compression_49,3293040329251744-puzzled,PUZZLED,PUZZLED,True,True
+compression_49,35449653931136615-puzzled,PUZZLED,FIREMAN2,True,False
+compression_49,4119573667019625-puzzled,PUZZLED,PUZZLED,True,True
+compression_49,4250569199107541-puzzled,PUZZLED,PUZZLED,True,True
+compression_49,49036680227076035-puzzled,PUZZLED,FIREMAN1,True,False
+compression_49,8434813746072627-puzzled,PUZZLED,MILK2,True,False
+compression_49,929892595638057-puzzled,PUZZLED,MILK1,True,False
+compression_49,06836612476374282-read,READ,THROW2,True,False
+compression_49,10439418782525745-read,READ,,False,False
+compression_49,11695712459013086-read,READ,THROW2,True,False
+compression_49,3363898293845027-read,READ,,False,False
+compression_49,3372554058959365-read,READ,READ,True,True
+compression_49,44835657742775226-read,READ,READ,True,True
+compression_49,6024023486827315-read,READ,ME,True,False
+compression_49,6264899046227357-read,READ,BED2,True,False
+compression_49,7179257483743249-read,READ,BORED2,True,False
+compression_49,8679847374335452-read,READ,BORED2,True,False
+compression_49,8703954060284524-read,READ,THINK,True,False
+compression_49,920002573608864-read,READ,BORED2,True,False
+compression_49,9985068116144047-read,READ,READ,True,True
+compression_49,00792407895198255-sleep,SLEEP,CELLPHONE,True,False
+compression_49,08177526594355822-sleep,SLEEP,GOOD,True,False
+compression_49,2139029309275231-sleep,SLEEP,SLEEP,True,True
+compression_49,2281067908916985-sleep,SLEEP,BORED2,True,False
+compression_49,4723150678110435-sleep,SLEEP,SLEEP,True,True
+compression_49,4923077555439661-sleep,SLEEP,SLEEP,True,True
+compression_49,6537841190153333-sleep,SLEEP,SUSPECT,True,False
+compression_49,7096733878911947-sleep,SLEEP,MILK1,True,False
+compression_49,8198688477414202-sleep,SLEEP,MONEY2,True,False
+compression_49,8841729385815713-sleep,SLEEP,FROM,True,False
+compression_49,8909948723540735-sleep,SLEEP,SUSPECT,True,False
+compression_49,983844511939516-sleep,SLEEP,FUNNY,True,False
+compression_49,03511376661595733-state,STATE,WATER,True,False
+compression_49,1040803918886768-state,STATE,,False,False
+compression_49,17524794178210668-state,STATE,STATE,True,True
+compression_49,18271197123208793-state,STATE,SUSPECT,True,False
+compression_49,3788833575126329-state,STATE,BED2,True,False
+compression_49,4694461474234821-state,STATE,MILK2,True,False
+compression_49,5794003489597817-state,STATE,BED2,True,False
+compression_49,697826811512068-state,STATE,THINK,True,False
+compression_49,7303575716454376-state,STATE,MONEY1,True,False
+compression_49,7564204869324316-state,STATE,STATE,True,True
+compression_49,874537940433896-state,STATE,STATE,True,True
+compression_49,04929006384894241-suspect,SUSPECT,THINK,True,False
+compression_49,0802732750527857-suspect,SUSPECT,THINK,True,False
+compression_49,1106625176205549-suspect,SUSPECT,,False,False
+compression_49,24352579944100605-suspect,SUSPECT,THINK,True,False
+compression_49,270548050578717-suspect,SUSPECT,YES,True,False
+compression_49,27639576523965825-suspect,SUSPECT,HELLO,True,False
+compression_49,3088780257974417-suspect,SUSPECT,,False,False
+compression_49,38371098487769073-suspect,SUSPECT,FEW,True,False
+compression_49,3971637067514109-suspect,SUSPECT,THINK,True,False
+compression_49,4415722041019188-suspect,SUSPECT,FEW,True,False
+compression_49,5087907176577109-suspect,SUSPECT,THINK,True,False
+compression_49,5388611099362861-suspect,SUSPECT,THINK,True,False
+compression_49,5952691413724642-suspect,SUSPECT,HELLO,True,False
+compression_49,9206328656393465-suspect,SUSPECT,FROM,True,False
+compression_49,35777208522732096-take,TAKE,COMPLAIN,True,False
+compression_49,3863873468220538-take,TAKE,TAKE,True,True
+compression_49,4194556507610132-take,TAKE,TAKE,True,True
+compression_49,4733713256209504-take,TAKE,,False,False
+compression_49,5432804607364146-take,TAKE,LOCK1,True,False
+compression_49,5617280048659572-take,TAKE,TAKE,True,True
+compression_49,6131249808179218-take,TAKE,SLEEP,True,False
+compression_49,6908254835180958-take,TAKE,,False,False
+compression_49,7990752827994236-take,TAKE,THROW2,True,False
+compression_49,9119549170580481-take,TAKE,GOOD,True,False
+compression_49,938121928998171-take,TAKE,GOOD,True,False
+compression_49,06170286063004182-think,THINK,,False,False
+compression_49,08518084784288305-think,THINK,THINK,True,True
+compression_49,4478704526203494-think,THINK,PUZZLED,True,False
+compression_49,5556596744977407-think,THINK,THINK,True,True
+compression_49,5965960580596394-think,THINK,,False,False
+compression_49,7763349468767458-think,THINK,FROM,True,False
+compression_49,7815332110154865-think,THINK,BORED2,True,False
+compression_49,8178850636707293-think,THINK,BOSS,True,False
+compression_49,8410803588889355-think,THINK,THINK,True,True
+compression_49,8569232579936605-think,THINK,BORED1,True,False
+compression_49,9182418417855749-think,THINK,SUSPECT,True,False
+compression_49,9516214129149208-think,THINK,CELLPHONE,True,False
+compression_49,005696856133584172-throw,THROW1,HELLO,True,False
+compression_49,2106879577968408-throw,THROW1,BORED2,True,False
+compression_49,27452022146018185-throw,THROW1,BORED2,True,False
+compression_49,2961907544324851-throw,THROW1,FEW,True,False
+compression_49,42349382103692634-throw,THROW1,FROM,True,False
+compression_49,4747205014628586-throw,THROW1,SLEEP,True,False
+compression_49,5411137791196174-throw,THROW1,FROM,True,False
+compression_49,5413192985560937-throw,THROW1,MILK1,True,False
+compression_49,5560196321217388-throw,THROW1,THROW1,True,True
+compression_49,576265465599193-throw,THROW1,BOSS,True,False
+compression_49,6948437877780458-throw,THROW1,FEW,True,False
+compression_49,7464426614248485-throw,THROW1,MILK2,True,False
+compression_49,9549461643109531-throw,THROW1,BED1,True,False
+compression_49,24115745665442145-throw 2,THROW2,THROW2,True,True
+compression_49,25235156632490874-throw 2,THROW2,THROW2,True,True
+compression_49,39179514340711363-throw 2,THROW2,MOTHER,True,False
+compression_49,43082027969479775-throw 2,THROW2,THROW2,True,True
+compression_49,5158933850074598-throw 2,THROW2,THROW2,True,True
+compression_49,5469295803118714-throw 2,THROW2,SLEEP,True,False
+compression_49,5864467346018862-throw 2,THROW2,THROW2,True,True
+compression_49,6969101015451555-throw 2,THROW2,HELLO,True,False
+compression_49,7285535544749062-throw 2,THROW2,BED2,True,False
+compression_49,7869215093173849-throw 2,THROW2,LOCK1,True,False
+compression_49,8559216951209667-throw 2,THROW2,AMAZING,True,False
+compression_49,8848193364363519-throw 2,THROW2,FEW,True,False
+compression_49,9084814148516305-throw 2,THROW2,MILK2,True,False
+compression_49,10952554539506631-tongue,TONGUE,SLEEP,True,False
+compression_49,16538366877078858-tongue,TONGUE,TONGUE,True,True
+compression_49,18793572427530347-tongue,TONGUE,FROM,True,False
+compression_49,3180818311436544-tongue,TONGUE,MONEY1,True,False
+compression_49,43750843655956917-tongue,TONGUE,TONGUE,True,True
+compression_49,44185907261489477-tongue,TONGUE,TONGUE,True,True
+compression_49,5322853783203081-tongue,TONGUE,BED2,True,False
+compression_49,66732158236899-tongue,TONGUE,LOCK1,True,False
+compression_49,8437488963585511-tongue,TONGUE,MONEY1,True,False
+compression_49,9066607607927726-tongue,TONGUE,TONGUE,True,True
+compression_49,9388164161732007-tongue,TONGUE,BED2,True,False
+compression_49,14783178666202978-transfer,TRANSFER,,False,False
+compression_49,20980902919938638-transfer,TRANSFER,FEW,True,False
+compression_49,31680385666705835-transfer,TRANSFER,FROM,True,False
+compression_49,36673377111332806-transfer,TRANSFER,TRANSFER,True,True
+compression_49,45548435897858-transfer,TRANSFER,COMPLAIN,True,False
+compression_49,4970823966591311-transfer,TRANSFER,BORED2,True,False
+compression_49,5506556109200023-transfer,TRANSFER,HONEST,True,False
+compression_49,5906631725173419-transfer,TRANSFER,PROXIMALIZATION,True,False
+compression_49,6306864386345432-transfer,TRANSFER,MONEY1,True,False
+compression_49,707774891921211-transfer,TRANSFER,FROM,True,False
+compression_49,8944236373969525-transfer,TRANSFER,TRANSFER,True,True
+compression_49,9496414283485668-transfer,TRANSFER,TRANSFER,True,True
+compression_49,9836563509263547-transfer,TRANSFER,BED2,True,False
+compression_49,0032949557328998402-water,WATER,BORED1,True,False
+compression_49,25669396550888335-water,WATER,ME,True,False
+compression_49,28568822555970064-water,WATER,GOOD,True,False
+compression_49,41194332281860335-water,WATER,,False,False
+compression_49,4408911106822304-water,WATER,WATER,True,True
+compression_49,5521352697044284-water,WATER,WATER,True,True
+compression_49,6252432727581858-water,WATER,MONEY1,True,False
+compression_49,6604106363350253-water,WATER,THINK,True,False
+compression_49,7006268761752481-water,WATER,TRANSFER,True,False
+compression_49,7705639151800205-water,WATER,WATER,True,True
+compression_49,8633906244621417-water,WATER,WATER,True,True
+compression_49,9541613491243199-water,WATER,WATER,True,True
+compression_49,029563612799205163-yes,YES,YES,True,True
+compression_49,05574938180658928-yes,YES,MILK2,True,False
+compression_49,09905526235759088-yes,YES,SUSPECT,True,False
+compression_49,41279108584600577-yes,YES,YES,True,True
+compression_49,5327840336837257-yes,YES,,False,False
+compression_49,541403296602635-yes,YES,YES,True,True
+compression_49,7199652013477922-yes,YES,YES,True,True
+compression_49,7442618628569746-yes,YES,THINK,True,False
+compression_49,9605571410103191-yes,YES,PROXIMALIZATION,True,False
+compression_49,9782863224987515-yes,YES,THROW1,True,False
 compression_51,007936758801010857-amazing,AMAZING,,False,False
 compression_51,028767628097788878-amazing,AMAZING,READ,True,False
 compression_51,23954470722547194-amazing,AMAZING,BORED2,True,False
