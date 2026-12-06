@@ -1,0 +1,4 @@
+model,accuracy,accuracy_std,ensemble_accuracy,top5,n_test,ensemble_gain_pts,ensemble_95%CI
+mediapipe,0.7302,0.006,0.7458,0.8903,535,1.5567,0.707 to 0.781
+sapiens,0.6773,0.0076,0.7178,0.8442,535,4.0533,0.678 to 0.754
+smplestx,0.6287,0.0206,0.6561,0.8729,535,2.7433,0.615 to 0.695
