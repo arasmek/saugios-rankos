@@ -1,5 +1,10 @@
 scenario,test,level,videos,kbps_median,kbps_q25,kbps_q75,kbps_mean,size_vs_original_median,encoded_as
 original,original,original,535,1662.3,1601.06,1746.37,1720.652,1.0,source file
+resolution_360,resolution,360,535,332.01,285.49,474.845,385.496,0.212,delivery libx264 crf 23
+resolution_240,resolution,240,535,177.31,153.19,241.235,197.235,0.111,delivery libx264 crf 23
+resolution_180,resolution,180,535,116.08,98.555,155.14,127.565,0.072,delivery libx264 crf 23
+resolution_144,resolution,144,535,80.53,68.635,103.19,86.522,0.05,delivery libx264 crf 23
+resolution_96,resolution,96,535,49.71,42.92,62.405,52.972,0.031,delivery libx264 crf 23
 compression_23,compression,23,535,543.72,477.36,780.11,690.511,0.358,libx264 -crf 23
 compression_28,compression,28,535,301.11,260.275,414.8,349.006,0.195,libx264 -crf 28
 compression_33,compression,33,535,175.28,144.9,227.375,190.644,0.107,libx264 -crf 33
