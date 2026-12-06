@@ -1,0 +1,47 @@
+group,requested,matched_classes
+Complex handshapes (one-handed),throw_2,THROW2
+Complex handshapes (one-handed),complain,COMPLAIN
+Complex handshapes (one-handed),cellphone,CELLPHONE
+Complex handshapes (one-handed),boss,BOSS
+Complex handshapes (one-handed),transfer,TRANSFER
+Complex handshapes (one-handed),proximalization,PROXIMALIZATION
+Complex handshapes (one-handed),take,TAKE
+Complex handshapes (one-handed),squeeze,NOT IN DATASET
+Complex handshapes (one-handed),fond,NOT IN DATASET
+Complex handshapes (one-handed),strict,NOT IN DATASET
+Complex handshapes (one-handed),listen,NOT IN DATASET
+Complex handshapes (one-handed),grass,NOT IN DATASET
+Complex handshapes (one-handed),whistle,NOT IN DATASET
+"Dynamic (handshape change, one-handed)",sleep,SLEEP
+"Dynamic (handshape change, one-handed)",pretty,PRETTY
+"Dynamic (handshape change, one-handed)",funny,FUNNY
+"Dynamic (handshape change, one-handed)",suspect,SUSPECT
+"Dynamic (handshape change, one-handed)",few,FEW
+"Dynamic (handshape change, one-handed)",tongue,TONGUE
+"Dynamic (handshape change, one-handed)",like,LIKE
+"Dynamic (handshape change, one-handed)",dont_like,NOT IN DATASET
+"Dynamic (handshape change, one-handed)",milk,"MILK1, MILK2"
+"Dynamic (handshape change, one-handed)",puzzled,PUZZLED
+Two-handed asymmetric,in,IN
+Two-handed asymmetric,grow,GROW
+Two-handed asymmetric,single out,NOT IN DATASET
+Two-handed asymmetric,last week,NOT IN DATASET
+Two-handed asymmetric,from,FROM
+Two-handed asymmetric,lock,"LOCK1, LOCK2, LOCK3"
+Two-handed asymmetric,honest,HONEST
+Two-handed asymmetric,state,STATE
+Two-handed asymmetric,effect,EFFECT
+Two-handed asymmetric,money,"MONEY1, MONEY2"
+Two-handed asymmetric,read,READ
+Simple handshapes (comparison),hello,HELLO
+Simple handshapes (comparison),telephone,NOT IN DATASET
+Simple handshapes (comparison),water,WATER
+Simple handshapes (comparison),mother,MOTHER
+Simple handshapes (comparison),me,ME
+Simple handshapes (comparison),fireman,"FIREMAN1, FIREMAN2"
+Simple handshapes (comparison),good,GOOD
+Simple handshapes (comparison),bed,"BED1, BED2"
+Simple handshapes (comparison),bored,"BORED1, BORED2"
+Simple handshapes (comparison),think,THINK
+Simple handshapes (comparison),amazing,AMAZING
+Simple handshapes (comparison),yes,YES
