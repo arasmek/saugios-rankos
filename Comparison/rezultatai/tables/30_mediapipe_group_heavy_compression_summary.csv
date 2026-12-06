@@ -1,5 +1,0 @@
-,n_signs,original,mean_acc_levels>=45,kept_fraction,drop_pts
-Complex handshapes (one-handed),7,0.765,0.471,0.615,29.412
-"Dynamic (handshape change, one-handed)",10,0.694,0.364,0.524,33.058
-Two-handed asymmetric,12,0.769,0.413,0.536,35.664
-Simple handshapes (comparison),14,0.78,0.486,0.622,29.48

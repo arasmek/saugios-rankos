@@ -1,4 +1,0 @@
-model,test,order,limit,original_accuracy,last_ok_level,first_bad_level,accuracy_there
-mediapipe,compression,codec,accuracy >= 90% of original,0.73,40,43,0.632
-sapiens,compression,codec,accuracy >= 90% of original,0.677,40,43,0.551
-smplestx,compression,codec,accuracy >= 90% of original,0.629,42,43,0.558

@@ -1,9 +1,0 @@
-scenario,group,n_errors,share_errors_same_group,expected_if_random
-original,Complex handshapes (one-handed),20,0.15,0.14
-original,"Dynamic (handshape change, one-handed)",37,0.216,0.209
-original,Two-handed asymmetric,33,0.636,0.256
-original,Simple handshapes (comparison),38,0.447,0.302
-levels >= 45 pooled,Complex handshapes (one-handed),180,0.2,0.14
-levels >= 45 pooled,"Dynamic (handshape change, one-handed)",308,0.237,0.209
-levels >= 45 pooled,Two-handed asymmetric,336,0.33,0.256
-levels >= 45 pooled,Simple handshapes (comparison),356,0.407,0.302
