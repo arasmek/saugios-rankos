@@ -1,0 +1,14 @@
+scenario,test,level,videos,kbps_median,kbps_q25,kbps_q75,kbps_mean,size_vs_original_median,encoded_as
+original,original,original,535,1662.3,1601.06,1746.37,1720.652,1.0,source file
+compression_23,compression,23,535,543.72,477.36,780.11,690.511,0.358,libx264 -crf 23
+compression_28,compression,28,535,301.11,260.275,414.8,349.006,0.195,libx264 -crf 28
+compression_33,compression,33,535,175.28,144.9,227.375,190.644,0.107,libx264 -crf 33
+compression_38,compression,38,535,105.95,87.485,134.05,112.302,0.064,libx264 -crf 38
+compression_40,compression,40,535,88.1,72.8,109.755,92.644,0.053,libx264 -crf 40
+compression_42,compression,42,535,74.01,61.195,90.665,77.22,0.044,libx264 -crf 42
+compression_43,compression,43,535,68.34,56.565,82.605,70.832,0.041,libx264 -crf 43
+compression_44,compression,44,535,62.36,51.91,75.87,65.1,0.038,libx264 -crf 44
+compression_45,compression,45,535,57.57,47.9,69.82,59.946,0.035,libx264 -crf 45
+compression_47,compression,47,535,47.98,40.085,57.4,49.705,0.029,libx264 -crf 47
+compression_49,compression,49,535,40.46,34.38,48.325,41.909,0.025,libx264 -crf 49
+compression_51,compression,51,535,35.04,29.905,41.555,36.362,0.022,libx264 -crf 51

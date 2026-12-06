@@ -1,0 +1,4 @@
+model,clean accuracy,90% kept at CRF,90% kept at kbit/s,90% kept at % of original size,50% kept at CRF,50% kept at kbit/s
+MediaPipe,0.73,41.0,81,4.9,48.9,41
+Sapiens,0.677,40.1,87,5.2,48.1,44
+SMPLest-X,0.629,42.3,72,4.3,49.5,39
