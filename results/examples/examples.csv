@@ -1,0 +1,10 @@
+category,video,sign,signer,first_wrong_crf_MP,first_wrong_crf_Sap,first_wrong_crf_SMX,smx_96_right,smx_crf47_right
+robust,5521352697044284-water,WATER,P9,99,99,99,True,True
+robust,9048307249380734-lock,LOCK1,P49,99,99,99,True,True
+robust,8421186263442344-boss,BOSS,P48,99,99,99,True,True
+fragile,5952691413724642-suspect,SUSPECT,P42,38,38,28,True,False
+fragile,6843278718682517-milk,MILK1,P48,43,23,43,True,True
+fragile,961710867146208-amazing,AMAZING,P18,43,43,23,False,False
+downscale,6487692101118172-in,IN,P18,51,49,28,True,False
+downscale,3735852275079681-complain,COMPLAIN,P9,23,45,28,True,False
+downscale,2139029309275231-sleep,SLEEP,P47,33,51,28,True,False
